@@ -1,5 +1,5 @@
 # ☕ HiringCafe — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-14 08:27 UTC*
+*Last updated: 2026-12-15 16:18 UTC*
 
 **0 new role(s)** since last run · 20 total in last 30d
 
