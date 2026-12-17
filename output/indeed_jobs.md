@@ -1,997 +1,852 @@
 # 🟦 Indeed — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-09 13:43 UTC*
+*Last updated: 2026-12-17 02:56 UTC*
 
-**152 new role(s)** since last run · 152 total in last 24h
+**129 new role(s)** since last run · 129 total in last 24h
 
-### [Program Manager](https://www.indeed.com/viewjob?jk=f332494f6a422ae8) — Revamp Engineering, Inc
+### [Senior Project Manager (REMOTE)](https://www.indeed.com/viewjob?jk=3d4d09042539331a) — Koniag Government Services
 - 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Project Manager, Enterprise Project Management - Remote](https://www.indeed.com/viewjob?jk=f68ac9ac9ec33f48) — Harbor Freight Tools
-- 📍 **Location:** Calabasas, CA, USA
-- 💰 **Salary:** $70k–$104k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Associate Project Manager - Fiber Partnerships](https://www.indeed.com/viewjob?jk=7f1c5723ff1c67bd) — Arium Networks
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $71k–$97k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Application Upgrade Project Manager-Javelina (Remote)](https://www.indeed.com/viewjob?jk=010ff136662f60c7) — Cobalt Benefits Group, LLC
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $75k–$115k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Creative Digital Project Manager](https://www.indeed.com/viewjob?jk=2679ab945403590e) — Wpromote, LLC
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $105k–$120k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Project Manager - Cloud & Compliance Advisory](https://www.indeed.com/viewjob?jk=dc25cb043269792c) — Coalfire
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $85k–$141k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Technical Program Manager, Federal EHR Interoperability](https://www.indeed.com/viewjob?jk=56cd307defc550b7) — Strategic Talent Sourcing
-- 📍 **Location:** Chantilly, VA, USA
-- 💰 **Salary:** $98.50/hr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager, Real Estate Pipeline and Execution Readiness](https://www.indeed.com/viewjob?jk=5d6e760f70277d8d) — JLL
-- 📍 **Location:** Charlotte, NC, USA
-- 💰 **Salary:** $155k–$175k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager, Consumer Excellence](https://www.indeed.com/viewjob?jk=579d199e2a3f0aac) — Convatec
-- 📍 **Location:** Bridgewater, NJ, USA
-- 💰 **Salary:** $91k–$125k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Enterprise Project Manager III](https://www.indeed.com/viewjob?jk=5680698b58a3bbbe) — SelectQuote
-- 📍 **Location:** Overland Park, KS, USA
-- 💰 **Salary:** $95k–$105k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Technical Program Manager – Power Automate](https://www.indeed.com/viewjob?jk=d15e47625839ad66) — Blueprint Technologies
-- 📍 **Location:** Redmond, WA, USA
 - 💰 **Salary:** $110k–$120k/yr
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
 
-### [Staff Program Manager - GTC](https://www.indeed.com/viewjob?jk=9fee61874816a67f) — Housecall Pro
+### [Custom Solutions Project Manager](https://www.indeed.com/viewjob?jk=cec9edfbe31a93e6) — FranklinCovey
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $110k–$161k/yr
+- 💰 **Salary:** $77k–$85k/yr
 - **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
 
-### [Program Manager](https://www.indeed.com/viewjob?jk=f2020d5bed63be0f) — Potawatomi Federal Solutions
+### [Senior Project Manager (US)](https://www.indeed.com/viewjob?jk=1a6fb16b9b53c68e) — 1r Agency
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $85k–$95k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Project Manager ll - Remote](https://www.indeed.com/viewjob?jk=0b143b2d4a818a53) — Tokio Marine Group
+- 📍 **Location:** Bala-Cynwyd, PA, USA
+- 💰 **Salary:** $85k–$105k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Senior Project Manager (REMOTE)](https://www.indeed.com/viewjob?jk=3a9afc4e4df1c557) — Koniag Government Services
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $110k–$120k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Program Manager](https://www.indeed.com/viewjob?jk=48e089b7a47eeaef) — AMERICAN SYSTEMS
+- 📍 **Location:** McLean, VA, USA
+- 💰 **Salary:** $173k–$225k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Campaign Project Manager](https://www.indeed.com/viewjob?jk=964ce15513ffd5a6) — Arrow Electronics
+- 📍 **Location:** Englewood, CO, USA
+- 💰 **Salary:** $88k–$120k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Developer Experience Program Manager](https://www.indeed.com/viewjob?jk=d7b9083d0345c2a8) — Fivetran
+- 📍 **Location:** Denver, CO, USA
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Strategic Planning & Program Manager-Remote within the US](https://www.indeed.com/viewjob?jk=9eb6cf0c58670d73) — Siemens Healthineers
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $110k–$152k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager I - Perinatal and Infant Mental Health (PIM) Network](https://www.indeed.com/viewjob?jk=e1d525c92aac2e82) — MedStar Health
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $73k–$140k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Engineering Program Manager (Remote)](https://www.indeed.com/viewjob?jk=a638890ab9cf99f5) — Cisco
+- 📍 **Location:** Denver, CO, USA
+- 💰 **Salary:** $139k–$282k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Manager](https://www.indeed.com/viewjob?jk=5ab1ecd6e83c9a99) — Liftoff
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $113k–$159k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Manager-Federal Data Modernization](https://www.indeed.com/viewjob?jk=5bd0ce7ae2a2eb2d) — Huntridge Labs, LLC
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $170k–$180k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Strategic Project Manager](https://www.indeed.com/viewjob?jk=dee839b96d6fb7e2) — First Due
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $150k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Technical Project Manager](https://www.indeed.com/viewjob?jk=71a226214aeb1477) — hendrenai
 - 📍 **Location:** Remote, USA
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Manager / Scrum Master (Data Management)](https://www.indeed.com/viewjob?jk=e69c8d019ba38353) — GranularTek LLC
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $60–$80/hr
-- **Work mode:** Remote in-state eligible
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Manager](https://www.indeed.com/viewjob?jk=b39420f5fd881bb4) — Potawatomi Training, LLC
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Manager II- New Technology Introduction](https://www.indeed.com/viewjob?jk=f0252e1e2b53c44a) — Eaton
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $130k–$190k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Media Operations Project Manager](https://www.indeed.com/viewjob?jk=24e2499f9b100136) — Maleda Tech
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $45–$53/hr
-- **Work mode:** Remote in-state eligible
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
-
-### [SAP Technical Project Manager](https://www.indeed.com/viewjob?jk=b2a70e740c13c500) — Tessera Labs
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $150k–$200k/yr
+### [Revenue Program Manager](https://www.indeed.com/viewjob?jk=d28ebef3a078692c) — WithMe, Inc.
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $100k–$120k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Manager | Remote, USA](https://www.indeed.com/viewjob?jk=b663152cb52fa51f) — Optiv
-- 📍 **Location:** Overland Park, KS, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Manager II- VAVE Portfolio Management](https://www.indeed.com/viewjob?jk=6c0d20b6bb981c2a) — Eaton
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $130k–$190k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Task Order Project Manager](https://www.indeed.com/viewjob?jk=7d6fa0d8f6f661a7) — VivSoft technologies
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $140k–$150k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Program Manager](https://www.indeed.com/viewjob?jk=63bbc3417f04562b) — United Biosource Corporation
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Project Manager / AI and Business Process Modernization Lead](https://www.indeed.com/viewjob?jk=95d44863bdd98798) — Potawatomi Training, LLC
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Program Manager, ELTI](https://www.indeed.com/viewjob?jk=df632770b76cd78a) — Yale University
-- 📍 **Location:** New Haven, CT, USA
-- 💰 **Salary:** $68k–$120k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Project Manager / AI and Business Process Modernization Lead](https://www.indeed.com/viewjob?jk=25a6c18c2e677759) — Potawatomi Federal Solutions
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Cybersecurity Program Manager](https://www.indeed.com/viewjob?jk=68ac0d0497064e18) — cFocus Software Incorporated
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Cybersecurity Analyst II](https://www.indeed.com/viewjob?jk=d2d73c3fcfa69149) — Personify Health
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $75k–$85k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager ? Federal Transit Oversight](https://www.indeed.com/viewjob?jk=d603a80eded003c1) — ROC Implementation and Management Inc.
-- 📍 **Location:** Gaithersburg, MD, USA
-- 💰 **Salary:** $70–$85/hr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Junior Project Manager – Cybersecurity Delivery](https://www.indeed.com/viewjob?jk=87148405bab669f1) — Quantum Sky
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $70k–$80k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Program Manager - Health Insurance](https://www.indeed.com/viewjob?jk=d54d6c95bf40e544) — Cognizant
-- 📍 **Location:** Pleasanton, CA, USA
-- 💰 **Salary:** $114k–$134k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager- Electrical](https://www.indeed.com/viewjob?jk=c80038c521af5ce9) — Shermco Industries
-- 📍 **Location:** Irving, TX, USA
-- 💰 **Salary:** $165k–$190k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Project Manager](https://www.indeed.com/viewjob?jk=9dd230be1b2927e1) — Thing5 LLC
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Business Analyst](https://www.indeed.com/viewjob?jk=4a0708ebfc15d06b) — MANTECH
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Data Analyst II](https://www.indeed.com/viewjob?jk=0061054e0e817ba4) — Strive Compounding Pharmacy
-- 📍 **Location:** Mesa, AZ, USA
-- 💰 **Salary:** $110k–$125k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Business Analyst](https://www.indeed.com/viewjob?jk=74468e96170d3885) — VIVA
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $48.57–$53.57/hr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Analyst (Staff) - Federal Consulting](https://www.indeed.com/viewjob?jk=3b3cdd83d969c7fa) — Sikich
-- 📍 **Location:** Alexandria, VA, USA
-- 💰 **Salary:** $68–$85/hr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Security Analyst I, Government Compliance](https://www.indeed.com/viewjob?jk=2a81769ea72a061e) — Bentley Systems
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Program Analyst](https://www.indeed.com/viewjob?jk=c74e49604589a98d) — Sikich
-- 📍 **Location:** Alexandria, VA, USA
-- 💰 **Salary:** $94–$112/hr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Reporting Business Analyst - Medicaid Provider Systems](https://www.indeed.com/viewjob?jk=4fceb6dc6f5bf6a4) — Maximus
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $110k–$130k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-09
-
-### [Management Program Analyst III](https://www.indeed.com/viewjob?jk=ee8d1bf6139e7325) — S & K Technologies, Inc.
-- 📍 **Location:** Oklahoma City, OK, USA
-- 💰 **Salary:** $68k–$74k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [School Operations Analyst](https://www.indeed.com/viewjob?jk=0677b4081dbb69bc) — Stride, Inc.
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $46k–$58k/yr
-- **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Data Analyst II](https://www.indeed.com/viewjob?jk=5cf35362bf016fc1) — Electrosoft Services Inc
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $115k–$135k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Analyst-Fraud](https://www.indeed.com/viewjob?jk=f903887b50caaa21) — NTT DATA
-- 📍 **Location:** Atlanta, GA, USA
-- 💰 **Salary:** $60–$70/hr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Dynamics 365 Finance & Operations Analyst](https://www.indeed.com/viewjob?jk=a4f3e98cab6b838e) — Graymatter
-- 📍 **Location:** Remote, USA
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Analyst II - Treasury Management](https://www.indeed.com/viewjob?jk=8e857fbd78fcfcc5) — First Citizens Bank
+### [Senior Manager, Program Manager - Offset and Industrialization (Remote)](https://www.indeed.com/viewjob?jk=df3cfb77e044282b) — Collins Aerospace
 - 📍 **Location:** Raleigh, NC, USA
-- 💰 **Salary:** $67k–$116k/yr
+- 💰 **Salary:** $132k–$252k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Jr Cyber Security Analyst](https://www.indeed.com/viewjob?jk=60a7409fe3375c7d) — Southern Scripts
-- 📍 **Location:** Dallas, TX, USA
+### [Human Services Case Management Program Manager I - REMOTE - NATIONWIDE](https://www.indeed.com/viewjob?jk=8d5debf0f1966a39) — STG International
+- 📍 **Location:** Washington, DC, USA
 - **Work mode:** Remote in-state eligible
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [ERP Business Analyst - Financial Accounting](https://www.indeed.com/viewjob?jk=0bbdc1c6fe88e9b2) — Lockheed Martin
+### [Sr. Project Manager, Professional Services](https://www.indeed.com/viewjob?jk=821d84446b252223) — Delinea
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $63k–$164k/yr
+- 💰 **Salary:** $116k–$145k/yr
 - **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Regional Program Manager- Physical Security Maturity & Transition](https://www.indeed.com/viewjob?jk=d5283289d92d84d5) — Pinkerton
-- 📍 **Location:** Norwalk, CT, USA
-- **Work mode:** On-site
+### [Senior Technical Project Manager](https://www.indeed.com/viewjob?jk=8680b8cf06134c02) — Cambium Learning Group
+- 📍 **Location:** Remote, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Staff Business Intelligence Analyst](https://www.indeed.com/viewjob?jk=71f803d967085240) — EchoStar
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $172k–$204k/yr
-- **Work mode:** On-site
+### [Program Manager - PA - A](https://www.indeed.com/viewjob?jk=8bef9442a3d17aca) — VALERIS
+- 📍 **Location:** Remote, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior Technical Program Manager](https://www.indeed.com/viewjob?jk=242a1833744e7c53) — National Grid
-- 📍 **Location:** Brooklyn, NY, USA
-- 💰 **Salary:** $165k–$208k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [ATM Installation Project Manager](https://www.indeed.com/viewjob?jk=9798efc2a8b30b8e) — JLL
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $85k–$128k/yr
-- **Work mode:** On-site
+### [Key Account Project Manager](https://www.indeed.com/viewjob?jk=bece58d84ab1e6a4) — Charles River Laboratories
+- 📍 **Location:** Wilmington, MA, USA
+- 💰 **Salary:** $120k–$140k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Manager](https://www.indeed.com/viewjob?jk=87212b3ba4e099a3) — Northwell Health
-- 📍 **Location:** Manhasset, NY, USA
-- 💰 **Salary:** $70k–$117k/yr
-- **Work mode:** On-site
+### [Federal Housing Project Manager](https://www.indeed.com/viewjob?jk=f87b27724bd7eace) — Senture
+- 📍 **Location:** Remote, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Deployment Strategist](https://www.indeed.com/viewjob?jk=2cfc5648f0437bfd) — Kobalt Labs
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $140k–$185k/yr
-- **Work mode:** On-site
+### [MSP Project Manager](https://www.indeed.com/viewjob?jk=c0b2b4a25cad7f28) — OST, Inc.
+- 📍 **Location:** McLean, VA, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Technical Project Manager](https://www.indeed.com/viewjob?jk=56d8b0a58e4a9302) — Information Technology Senior Management Forum
-- 📍 **Location:** Basking Ridge, NJ, USA
-- 💰 **Salary:** $120k–$231k/yr
-- **Work mode:** On-site
+### [Project Manager- TAP Operations Lead](https://www.indeed.com/viewjob?jk=438e5e1df17b85c2) — Zeiders Enterprises
+- 📍 **Location:** Woodbridge, VA, USA
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior IT Program Manager – Agile Delivery & Governance](https://www.indeed.com/viewjob?jk=6f5492b5b07e31f6) — Cognizant
+- 📍 **Location:** Louisville, KY, USA
+- 💰 **Salary:** $88k–$139k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior AI Project/Program Manager](https://www.indeed.com/viewjob?jk=f88fda1a58d8521f) — MILBANK LLP
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $180k–$200k/yr
-- **Work mode:** On-site
+### [Associate Cyber Threat Intelligence Analyst - Remote](https://www.indeed.com/viewjob?jk=1ec4834a4898c45b) — Center for Internet Security
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $34.47–$56.88/hr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Technical Project Manager](https://www.indeed.com/viewjob?jk=0124639bb939be8f) — Verizon
-- 📍 **Location:** Basking Ridge, NJ, USA
-- 💰 **Salary:** $120k–$231k/yr
-- **Work mode:** On-site
+### [Senior Threat Analyst, Mandiant Custom Intelligence](https://www.indeed.com/viewjob?jk=58e7b88154cb31f9) — Google
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $138k–$200k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Junior Business Analyst](https://www.indeed.com/viewjob?jk=3507ea906abdf0ea) — Skidmore, Owings & Merrill
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $85k–$100k/yr
-- **Work mode:** On-site
+### [Cybersecurity Analyst](https://www.indeed.com/viewjob?jk=a2d9e6bd662cae88) — Amentum
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $68k–$80k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Pre & Post Trade Middle Office Operations Analyst](https://www.indeed.com/viewjob?jk=5f652359f4d9c0df) — Santander
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $52k–$90k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Data Analyst Supply Chain Planning](https://www.indeed.com/viewjob?jk=a34fc8661ab5db80) — BD
-- 📍 **Location:** Franklin Lakes, NJ, USA
-- 💰 **Salary:** $120k–$192k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Operations Analyst](https://www.indeed.com/viewjob?jk=2e95979c4801320f) — Conair LLC
-- 📍 **Location:** Stamford, CT, USA
-- 💰 **Salary:** $70k–$75k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Business Analyst/Project Manager](https://www.indeed.com/viewjob?jk=44f4332eaf1d3232) — Mazuma Software
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $600/day
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-09
-
-### [Telecommunications Business Analyst](https://www.indeed.com/viewjob?jk=00a6fbc0a2c690b4) — Avis Budget Group
-- 📍 **Location:** Parsippany-Troy Hills, NJ, USA
-- **Work mode:** On-site
+### [Business Analyst](https://www.indeed.com/viewjob?jk=1b0fc30dce50fc1b) — Peraton
+- 📍 **Location:** Arlington, TX, USA
+- 💰 **Salary:** $86k–$138k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Operations Analyst](https://www.indeed.com/viewjob?jk=da1c581de80f7499) — Imperial Brady
-- 📍 **Location:** Jersey City, NJ, USA
-- 💰 **Salary:** $80k–$85k/yr
-- **Work mode:** On-site
+### [Lead Healthcare Information Security Analyst HIT - Full Time](https://www.indeed.com/viewjob?jk=931e0413d7a13d02) — Mlk-Community-Healthcare-1
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $98k–$130k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Operations Analyst](https://www.indeed.com/viewjob?jk=27b8ded467c39ee0) — Stratus Team LLC
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $85k–$125k/yr
-- **Work mode:** On-site
+### [Talent Management Project Manager (Remote)](https://www.indeed.com/viewjob?jk=dbabc1ffd0d4aebc) — RTX
+- 📍 **Location:** Raleigh, NC, USA
+- 💰 **Salary:** $108k–$204k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Data, Modeling, and Analytics Development Program Analyst/Associate](https://www.indeed.com/viewjob?jk=5bd1b3f5413c22b9) — PNC Financial Services Group
-- 📍 **Location:** East Brunswick, NJ, USA
-- 💰 **Salary:** $39k–$126k/yr
-- **Work mode:** On-site
+### [Credentialing Accreditation Program Manager](https://www.indeed.com/viewjob?jk=48eb700afbba92f6) — Monogram Health
+- 📍 **Location:** Brentwood, TN, USA
+- 💰 **Salary:** $102k–$135k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-16
+
+### [Manager Data Analystics](https://www.indeed.com/viewjob?jk=bfd43433648642c5) — Lodestar Claims & Risk Services
+- 📍 **Location:** Tampa, FL, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Operations Analyst (Derivatives) at Major Japanese Bank 1571](https://www.indeed.com/viewjob?jk=29f448b1027bffa0) — NSD International
-- 📍 **Location:** Manhattan, NY, USA
-- 💰 **Salary:** $36/hr
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Analyst – Capital Markets / Securities Finance](https://www.indeed.com/viewjob?jk=3036b6386d9d871a) — GranularTek LLC
-- 📍 **Location:** Jersey City, NJ, USA
-- 💰 **Salary:** $160k–$200k/yr
-- **Work mode:** On-site
+### [Health Information Security Analyst HIT - Full Time](https://www.indeed.com/viewjob?jk=4e728c1a6df9ec01) — Mlk-Community-Healthcare-1
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $80k–$110k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Operations Analyst](https://www.indeed.com/viewjob?jk=2541f02d4c6f75c4) — Total Orthopedics & Sports Medicine
-- 📍 **Location:** Syosset, NY, USA
-- 💰 **Salary:** $22–$25/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Analyst / IT Project Manager (Technical)](https://www.indeed.com/viewjob?jk=ed6f357220e7248c) — Infoville Inc
-- 📍 **Location:** Iselin, NJ, USA
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
-
-### [Maintenance Operations Analyst](https://www.indeed.com/viewjob?jk=c941d3d97fad614c) — HICKAM COMMUNITIES LLC
-- 📍 **Location:** Honolulu, HI, USA
-- 💰 **Salary:** $28.76/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Program Analyst](https://www.indeed.com/viewjob?jk=5b33cf5c7fddcf3b) — SAIC
-- 📍 **Location:** Camp Smith, HI, USA
-- 💰 **Salary:** $100k–$140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Operations Program Manager](https://www.indeed.com/viewjob?jk=98eb09dde460b1c5) — L3Harris
-- 📍 **Location:** Hanover, MD, USA
-- 💰 **Salary:** $67k–$124k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [RCI Intake and Mapping Operations Program Manager](https://www.indeed.com/viewjob?jk=ae3f27270b2aba28) — Google
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $164k–$239k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Technical Program Manager, Hardware Lifecycle, Amazon Dedicated Cloud, ADC Infrastructure Operations Planning Team and Hardware Lifecycle Team](https://www.indeed.com/viewjob?jk=ba80d8911b13bbd3) — Amazon.com
-- 📍 **Location:** Arlington, VA, USA
+### [Medicaid Systems Information Security Manager](https://www.indeed.com/viewjob?jk=bd11133c79367634) — General Dynamics Information Technology
+- 📍 **Location:** Remote, USA
 - 💰 **Salary:** $149k–$201k/yr
-- **Work mode:** On-site
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Healthcare Data Analyst](https://www.indeed.com/viewjob?jk=f5a8d53b27278083) — Bluestone Physician Services
+- 📍 **Location:** Stillwater, MN, USA
+- 💰 **Salary:** $85k–$95k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-17
 
-### [Program Operations Manager - National Security Analysis](https://www.indeed.com/viewjob?jk=ec51f0dda5c2e614) — Johns Hopkins University Applied Physics Laboratory
-- 📍 **Location:** Laurel, MD, USA
-- 💰 **Salary:** $63k–$180k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-09
-
-### [National Security Missions - Program Manager](https://www.indeed.com/viewjob?jk=6f0c20f4063b00dd) — Iridium Satellite, LLC
-- 📍 **Location:** Reston, VA, USA
-- 💰 **Salary:** $175k–$228k/yr
-- **Work mode:** On-site
+### [Principal Workday Security Analyst](https://www.indeed.com/viewjob?jk=637ba26613093613) — St. Jude Children's Research Hospital
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $104k–$186k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [Senior Program Manager - Cybersecurity](https://www.indeed.com/viewjob?jk=c2bff1b2a0f9dca9) — Revolutional, LLC
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $150k–$200k/yr
-- **Work mode:** On-site
+### [D&T Operations Analyst](https://www.indeed.com/viewjob?jk=48e221134a079737) — CBRE
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $85k–$105k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Security Cooperation Program Manager](https://www.indeed.com/viewjob?jk=41e3f7afc0fd1da8) — SAIC
-- 📍 **Location:** Arlington, VA, USA
-- 💰 **Salary:** $180k–$220k/yr
-- **Work mode:** On-site
+### [Proposal and Database Operations Analyst](https://www.indeed.com/viewjob?jk=5c6ae888787ce028) — Noblis
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $79k–$123k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [UAS Intelligence Analyst](https://www.indeed.com/viewjob?jk=c2b65d01a1c85f5e) — NexTech Solutions LLC
-- 📍 **Location:** Sterling, VA, USA
-- 💰 **Salary:** $140k–$175k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Cyber Threat Analyst](https://www.indeed.com/viewjob?jk=53bfc49355ca3a2c) — PHIA
-- 📍 **Location:** Fairfax, VA, USA
-- 💰 **Salary:** $121k–$174k/yr
-- **Work mode:** On-site
+### [Chargeback Business Analyst - Evernorth - Remote](https://www.indeed.com/viewjob?jk=f5d952861edc4f78) — The Cigna Group
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $60k–$100k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [FIRST Nuclear Security Senior Program Analyst](https://www.indeed.com/viewjob?jk=01d338c651649c33) — General Dynamics Information Technology
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $102k–$138k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Military Operations Analyst](https://www.indeed.com/viewjob?jk=578b75d78a008bb1) — Systems Planning and Analysis, Inc. (SPA)
-- 📍 **Location:** Alexandria, VA, USA
-- 💰 **Salary:** $90k–$110k/yr
-- **Work mode:** On-site
+### [Business Analyst](https://www.indeed.com/viewjob?jk=4b61955469a27f48) — Cardinal Health
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $68k–$98k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Executive Program Analyst](https://www.indeed.com/viewjob?jk=2fde71f5cfe77a5a) — Parsons
-- 📍 **Location:** Dahlgren, VA, USA
-- 💰 **Salary:** $104k–$181k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
+### [EverPro - Sales Operations Analyst (Remote, US)](https://www.indeed.com/viewjob?jk=026dc512b825d3e1) — Evercommerce
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $100k–$120k/yr
+- **Work mode:** Remote in-state eligible
+- 🕒 **Posted:** 2026-12-16
 
-### [Intelligence Analyst II](https://www.indeed.com/viewjob?jk=eb3ec44f56442277) — Spry Methods, Inc
-- 📍 **Location:** Vienna, VA, USA
-- **Work mode:** On-site
+### [Sales Operations Analyst - Remote](https://www.indeed.com/viewjob?jk=d2ad51273435d2c5) — Motorola Solutions
+- 📍 **Location:** Chicago, IL, USA
+- 💰 **Salary:** $70k–$90k/yr
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Cyber Investigations Analyst](https://www.indeed.com/viewjob?jk=c877cedd82e1e2bd) — Peraton
-- 📍 **Location:** Arlington, VA, USA
-- 💰 **Salary:** $66k–$106k/yr
-- **Work mode:** On-site
+### [Senior Business Data Analyst - Remote](https://www.indeed.com/viewjob?jk=150abd6a1c9934e6) — Providence
+- 📍 **Location:** Liberty Lake, WA, USA
+- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Program Manager](https://www.indeed.com/viewjob?jk=9f800e898df63fc6) — Saxman One
-- 📍 **Location:** Chantilly, VA, USA
-- 💰 **Salary:** $135k–$150k/yr
+### [Business Operations Manager](https://www.indeed.com/viewjob?jk=b65cb021dc67b5b3) — Taboola
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $98k–$125k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [COMSEC Technical Program Manager](https://www.indeed.com/viewjob?jk=b3fcaa5bc31a6749) — SAIC
-- 📍 **Location:** Springfield, VA, USA
-- 💰 **Salary:** $180k–$220k/yr
+### [Strategy and Operations Manager](https://www.indeed.com/viewjob?jk=788f1a85c146f42d) — Robinhood
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $242k–$279k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Manager](https://www.indeed.com/viewjob?jk=4f97a6e6a3b33f5c) — X-Energy
-- 📍 **Location:** Rockville, MD, USA
-- 💰 **Salary:** $152k–$175k/yr
+### [Business Intelligence Analyst](https://www.indeed.com/viewjob?jk=b8918d038ec64767) — BNY
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $61.60–$77/hr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-17
 
-### [Principal Associate, Project Manager for Product Solutions - Process Automation Analyst](https://www.indeed.com/viewjob?jk=ce7b0d0f37012a6d) — Capital One
-- 📍 **Location:** McLean, VA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Principal Associate, Project Manager for Product Solutions - Process Automation Analyst](https://www.indeed.com/viewjob?jk=29e2191d6d804e47) — Information Technology Senior Management Forum
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $110k–$150k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Project Manager - Full Line Solutions](https://www.indeed.com/viewjob?jk=db7fddb5933490b5) — Barry Wehmiller Companies Inc
-- 📍 **Location:** Baltimore, MD, USA
-- 💰 **Salary:** $115k–$135k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Program Manager, Logistics Inventory Control](https://www.indeed.com/viewjob?jk=8add75516a897ee1) — American Red Cross
-- 📍 **Location:** Washington, DC, USA
+### [Data Analyst](https://www.indeed.com/viewjob?jk=ee5a6b33653cc121) — Academy Securities
+- 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $80k–$100k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [UAS Solutions Development Project Manager](https://www.indeed.com/viewjob?jk=92a10f1ae7644f42) — NexTech Solutions LLC
-- 📍 **Location:** Sterling, VA, USA
-- 💰 **Salary:** $150k–$170k/yr
+### [Business Operations Analyst](https://www.indeed.com/viewjob?jk=2f0cd4fcc31b9c0e) — MongoDB
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $69k–$136k/yr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Manager](https://www.indeed.com/viewjob?jk=8d72ff9380753065) — CBRE
-- 📍 **Location:** Ashburn, VA, USA
-- 💰 **Salary:** $166k–$216k/yr
+### [Data Analyst at Major Japanese Bank 1648](https://www.indeed.com/viewjob?jk=a95e7aaae5c44dd1) — NSD International
+- 📍 **Location:** Jersey City, NJ, USA
+- 💰 **Salary:** $60/hr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
 
-### [Technical Infrastructure Program Manager, DC Infra Capacity Delivery](https://www.indeed.com/viewjob?jk=12a35f210ef629a2) — Amazon.com
-- 📍 **Location:** Herndon, VA, USA
-- 💰 **Salary:** $127k–$172k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Sr. Associate, Data Analyst - Audit](https://www.indeed.com/viewjob?jk=b600b34049f7a11d) — Capital One
-- 📍 **Location:** McLean, VA, USA
+### [Media Intelligence Analyst, Tracking & Measurement](https://www.indeed.com/viewjob?jk=f636582fe1d4a433) — Situation Group
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $80k–$90k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior Data Analyst - Commercial Banking](https://www.indeed.com/viewjob?jk=22500389e7b27ec1) — Capital One
-- 📍 **Location:** McLean, VA, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Data Analyst - Card](https://www.indeed.com/viewjob?jk=a649cc83b154e527) — Information Technology Senior Management Forum
-- 📍 **Location:** McLean, VA, USA
-- 💰 **Salary:** $101k–$127k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Business Analyst](https://www.indeed.com/viewjob?jk=a78ca4179a64563a) — HIGHPOINT
-- 📍 **Location:** Chantilly, VA, USA
+### [Business Analyst New York, United States Dec. 16, 2026](https://www.indeed.com/viewjob?jk=c46c60cb83077250) — Alter Domus
+- 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $85k–$95k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- **Job type:** internship
+- 🕒 **Posted:** 2026-12-16
 
-### [Sales Operations Business Analyst - US](https://www.indeed.com/viewjob?jk=f0a942bf7a9b5f9e) — VW Credit, Inc
-- 📍 **Location:** Reston, VA, USA
-- 💰 **Salary:** $66k–$112k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Sr. Military Operations Analyst](https://www.indeed.com/viewjob?jk=68c7ae16cc93232f) — Systems Planning and Analysis, Inc. (SPA)
-- 📍 **Location:** Alexandria, VA, USA
-- 💰 **Salary:** $130k–$150k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Data Analyst - PMDA (C)](https://www.indeed.com/viewjob?jk=d01a42d7a6f5f124) — Nemean Solutions
-- 📍 **Location:** Washington, DC, USA
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Business Operations Analyst (BOND) - Clearance required](https://www.indeed.com/viewjob?jk=0c5a17ed914bf97d) — LMI
-- 📍 **Location:** Arlington, VA, USA
-- 💰 **Salary:** $72k–$115k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Data Analyst](https://www.indeed.com/viewjob?jk=80db5656ac8158ba) — Bright Star Solutions LLC
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $120k–$140k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Management And Program Analyst](https://www.indeed.com/viewjob?jk=9f9c55c117c1a96a) — U.S. Customs and Border Protection
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $106k–$138k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Security Analyst](https://www.indeed.com/viewjob?jk=3611f7c655da3419) — Echo Five Group
-- 📍 **Location:** Washington Navy Yard, DC, USA
-- 💰 **Salary:** $95k–$105k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Data Analyst II](https://www.indeed.com/viewjob?jk=e953c110457e1959) — Electrosoft
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $115k–$135k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Data Analyst](https://www.indeed.com/viewjob?jk=c6998dc06a524984) — Bright Star Solutions LLC
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $150k–$170k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Business Analyst - Mid](https://www.indeed.com/viewjob?jk=438f09f1a6266f0f) — Spry Methods, Inc
-- 📍 **Location:** Quantico, VA, USA
-- 💰 **Salary:** $80–$90/hr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior / Program Analyst (6461)](https://www.indeed.com/viewjob?jk=0ae2d05c3194a3bf) — Three Saints Bay, LLC
-- 📍 **Location:** Washington, DC, USA
-- 💰 **Salary:** $65k–$85k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [IT Program Manager - Marketing Technology](https://uk.indeed.com/viewjob?jk=4313ad81972eaa39) — International Rescue Committee
-- 📍 **Location:** London, ENG, UK
-- 💰 **Salary:** $56k–$110k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager, Human Rights and Social Impact - Supplier Assessment Operations](https://uk.indeed.com/viewjob?jk=66c4caf8278ce225) — Amazon.com
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [TDS Operations Analyst III](https://uk.indeed.com/viewjob?jk=f18993b8bb8247ed) — TD
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Cybersecurity Analyst – Purple Team](https://uk.indeed.com/viewjob?jk=88bf8ce54d406f9a) — Vanguard
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Junior Project Manager](https://uk.indeed.com/viewjob?jk=0b086b2a54490bb5) — Expleo Group
-- 📍 **Location:** Stevenage, ENG, UK
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Project Manager (Active SC)](https://uk.indeed.com/viewjob?jk=d5f3df897ea2a7d6) — CGI
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Project Management - Project Manager](https://uk.indeed.com/viewjob?jk=eada332f492b488c) — Amphenol Limited Career Page
-- 📍 **Location:** Whitstable, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Cybersecurity Analyst II](https://uk.indeed.com/viewjob?jk=d4d431b6838731e6) — Starbucks
-- 📍 **Location:** London, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Project Manager and Business Analyst](https://uk.indeed.com/viewjob?jk=9b56f924735c29cb) — LexisNexis Legal & Professional
-- 📍 **Location:** Farringdon, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Project Manager and Business Analyst](https://uk.indeed.com/viewjob?jk=9c5ce37b01c97d55) — RELX Group
-- 📍 **Location:** Farringdon, ENG, UK
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Senior Business Intelligence Manager](https://ae.indeed.com/viewjob?jk=47df28e618f88585) — Trade Quo Global Ltd
-- 📍 **Location:** Dubai, DU, United Arab Emirates
+### [Data Analyst (GRC) at Major Japanese Bank](https://www.indeed.com/viewjob?jk=02a9eeb1dd1840f3) — NSD International
+- 📍 **Location:** Jersey City, NJ, USA
+- 💰 **Salary:** $58/hr
 - **Work mode:** On-site
 - **Job type:** contract
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [RCI Intake and Mapping Operations Program Manager](https://www.indeed.com/viewjob?jk=a8ef2036ced4143c) — Google
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $164k–$239k/yr
+### [Compliance Program Manager - Analyst](https://www.indeed.com/viewjob?jk=82f7c28c09a06b21) — ReFocus Eye Health
+- 📍 **Location:** Stamford, CT, USA
+- 💰 **Salary:** $70k–$85k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Tactical Intelligence Analyst - Night Shift](https://www.indeed.com/viewjob?jk=3eb20c36ea665628) — Control Risks
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $70k–$75k/yr
+### [All-Source Intelligence Analyst](https://www.indeed.com/viewjob?jk=79f890e572b9fa39) — Booz Allen Hamilton
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $62k–$141k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Tactical Intelligence Analyst - Swing Shift](https://www.indeed.com/viewjob?jk=54753930844de8aa) — Control Risks
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $70k–$75k/yr
+### [Language-Enabled All-Source Intelligence Analyst](https://www.indeed.com/viewjob?jk=2ba5099a5a47b2a3) — Booz Allen Hamilton
+- 📍 **Location:** Reston, VA, USA
+- 💰 **Salary:** $62k–$141k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Wallet & Card Program Manager](https://www.indeed.com/viewjob?jk=57d33d51bbc70b28) — Ria Money Transfer
-- 📍 **Location:** Buena Park, CA, USA
+### [Cyber Threat Analyst - GTA](https://www.indeed.com/viewjob?jk=be3fd65a7703af38) — Peraton
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $86k–$138k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Principal Cybersecurity Analyst](https://www.indeed.com/viewjob?jk=ac4bb0605dc5cc94) — Northrop Grumman
-- 📍 **Location:** Redondo Beach, CA, USA
-- 💰 **Salary:** $102k–$176k/yr
+### [Senior Counterintelligence Analyst](https://www.indeed.com/viewjob?jk=305200ac5e2dcc19) — AMERICAN SYSTEMS
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $100k–$173k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Sr Program Manager, Community Investments](https://www.indeed.com/viewjob?jk=524e768811f5580d) — Lendistry
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $115k–$130k/yr
+### [All Source Intelligence Analyst, Mid](https://www.indeed.com/viewjob?jk=03c1898116b44595) — Booz Allen Hamilton
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $62k–$141k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [On-Site Data Analyst](https://www.indeed.com/viewjob?jk=0f1df0f8ef421bed) — Behr Paint Company
-- 📍 **Location:** Santa Ana, CA, USA
-- 💰 **Salary:** $79k–$124k/yr
+### [Program Manager](https://www.indeed.com/viewjob?jk=93fff7e403c6a22c) — Koniag Government Services
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $100k–$115k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [Operations & Workforce Data Analyst 資料分析員](https://www.indeed.com/viewjob?jk=96e333a5bf2dbf5a) — Western Post US
-- 📍 **Location:** Fontana, CA, USA
+### [Project Manager-Task Lead Level I (6.4)](https://www.indeed.com/viewjob?jk=5cb1858d4ec30e6b) — Koniag Government Services
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $115k–$124k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Program Manager](https://www.indeed.com/viewjob?jk=42e46ce9ecf7c2f6) — Leidos
+- 📍 **Location:** Gaithersburg, MD, USA
+- 💰 **Salary:** $135k–$244k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Manager](https://www.indeed.com/viewjob?jk=95bf86326f9990c6) — Serco
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $96k–$130k/yr
+- **Work mode:** On-site
+- **Job type:** parttime
+- 🕒 **Posted:** 2026-12-16
+
+### [IT Project Manager](https://www.indeed.com/viewjob?jk=2e6613591f5a4687) — STG International
+- 📍 **Location:** Rockville, MD, USA
+- 💰 **Salary:** $70/hr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager](https://www.indeed.com/viewjob?jk=b2083f8d4579f7bd) — Gointellects Inc.
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $84/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Manager - Aviation Hangars](https://www.indeed.com/viewjob?jk=768f86eb15ffc130) — STV Group
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $224k–$249k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager Master](https://www.indeed.com/viewjob?jk=1a86c2a33e729205) — Gointellects Inc.
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $59/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Project Manager - Strategy & Performance Management](https://www.indeed.com/viewjob?jk=e9020b7e5266b490) — SD Solutions LLC
+- 📍 **Location:** Arlington, VA, USA
+- 💰 **Salary:** $135k–$165k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [DHCF DCAS Project Manager](https://www.indeed.com/viewjob?jk=4f639f6601b19d86) — RIZEUP TECHNOLOGY TRAINING LLC
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $60–$70/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [IT Project Manager - Local DC Area ONLY](https://www.indeed.com/viewjob?jk=43b92f774bc93dbe) — HILL TECHNOLOGIES
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $95/hr
+- **Work mode:** On-site
+- **Job type:** fulltime, contract
+- 🕒 **Posted:** 2026-12-16
+
+### [DHCF DCAS Project Manager](https://www.indeed.com/viewjob?jk=cf3889a83a100957) — Collaboredge
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $75–$90/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Technical Project Manager](https://www.indeed.com/viewjob?jk=1ea4a166e53240b6) — Fusion Innovation
+- 📍 **Location:** Chantilly, VA, USA
+- 💰 **Salary:** $100k–$215k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [DHCF Project Manager Master](https://www.indeed.com/viewjob?jk=55d9a814b87093e2) — Collaboredge
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $52–$63/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [DHCF DCAS Project Manager (817760)](https://www.indeed.com/viewjob?jk=c601b4193daba482) — ADVANCED NETWORK CONSULTING
+- 📍 **Location:** Washington, DC, USA
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-16
+
+### [8yrs Project Manager with medicaid & PMP cert](https://www.indeed.com/viewjob?jk=865ddc5e836a8fe8) — Gointellects Inc.
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $84–$90/hr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Sr. Program Analyst](https://www.indeed.com/viewjob?jk=5e45adf2604e40a1) — Innovatus Technology Consulting
+- 📍 **Location:** Dahlgren, VA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Lead Project Manager - Public Sector](https://www.indeed.com/viewjob?jk=6be89189a1121f29) — Celonis
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $160k–$189k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Product Release Program Manager](https://www.indeed.com/viewjob?jk=075160ebedf7a1dd) — Everseen
+- 📍 **Location:** Herndon, VA, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager – Systems Engineering (Intelligence Center)](https://www.indeed.com/viewjob?jk=2feeaed297967320) — MITRE
+- 📍 **Location:** Washington, DC, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Growth Operations Analyst](https://www.indeed.com/viewjob?jk=e1424534a8776fb9) — Leidos
+- 📍 **Location:** Reston, VA, USA
+- 💰 **Salary:** $90k–$162k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Program Analyst](https://www.indeed.com/viewjob?jk=0ffded738d388013) — Dept of Employment Services
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $93k–$120k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Data Analyst](https://www.indeed.com/viewjob?jk=f833b0890e017428) — Advance Gov Partners Incorporated
+- 📍 **Location:** Reston, VA, USA
 - 💰 **Salary:** $25–$30/hr
 - **Work mode:** On-site
-- **Job type:** fulltime, internship
-- 🕒 **Posted:** 2026-12-09
+- **Job type:** parttime
+- 🕒 **Posted:** 2026-12-16
 
-### [Business Operations Analyst](https://www.indeed.com/viewjob?jk=c6d4cf85551a8d7f) — CRISSAIR INC
-- 📍 **Location:** Valencia, CA, USA
-- 💰 **Salary:** $29–$36/hr
+### [Business Intelligence Business Analyst](https://www.indeed.com/viewjob?jk=d01eb04c792e8a1a) — GEICO
+- 📍 **Location:** Bethesda, MD, USA
+- 💰 **Salary:** $80k–$141k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Sr IT Security Analyst](https://www.indeed.com/viewjob?jk=e09d7438bbfbd577) — AEG Worldwide
-- 📍 **Location:** Los Angeles, CA, USA
-- 💰 **Salary:** $120k–$130k/yr
+### [Program Analyst](https://www.indeed.com/viewjob?jk=d0fbc19829d5d339) — US Joint Activities
+- 📍 **Location:** Fort Meade, MD, USA
+- 💰 **Salary:** $122k–$166k/yr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior Security Analyst](https://www.indeed.com/viewjob?jk=37b07c3544438c8c) — Chapman University
-- 📍 **Location:** Orange, CA, USA
-- 💰 **Salary:** $110k–$120k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [ABA Program Manager, Severe Behavior Services, Ontario](https://www.indeed.com/viewjob?jk=87bca0b267845e2b) — Easterseals Southern California
-- 📍 **Location:** Ontario, CA, USA
-- 💰 **Salary:** $72k–$90k/yr
+### [Senior Business Analyst, Retail Bank Enterprise Payments](https://www.indeed.com/viewjob?jk=1296458fc771da56) — Capital One
+- 📍 **Location:** McLean, VA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Business Analyst Finance Data Reporting réglementaire FINREP (IT) / Freelance](https://fr.indeed.com/viewjob?jk=86b9f8118c21aaa7) — SThree
-- 📍 **Location:** Paris, A8, France
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Data Analyst senior - Philanthropie H/F/X](https://fr.indeed.com/viewjob?jk=d04736194145c94e) — Institut Pasteur
-- 📍 **Location:** Paris, A8, France
+### [Joint Concept & Futures Analyst (Military Operations Analyst 5)](https://www.indeed.com/viewjob?jk=1ebd08190c2d1f74) — HII
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $118k–$165k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Business Analyst Supply Chain Planning H/F](https://fr.indeed.com/viewjob?jk=cf42325b1a390a49) — Saint-Gobain
-- 📍 **Location:** Courbevoie, A8, France
-- 💰 **Salary:** $40k–$45k/yr
+### [Mid-Level Personnel Security Analyst - Temporary](https://www.indeed.com/viewjob?jk=90fc6ece12d5e734) — Quantum Sky
+- 📍 **Location:** Alexandria, VA, USA
+- 💰 **Salary:** $43–$48/hr
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** temporary
+- 🕒 **Posted:** 2026-12-16
 
-### [Finance and Business Operations Manager, Facebook](https://www.indeed.com/viewjob?jk=37833e6bd3c4a493) — Meta
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $162k–$229k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Delivery Engineering Strategy and Operations Manager, Google Cloud](https://www.indeed.com/viewjob?jk=732b28d7c716afb1) — Google
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $234k–$325k/yr
+### [Senior Business Analyst - Card Loss Forecast and Allowance](https://www.indeed.com/viewjob?jk=214a63d81eb7ca44) — Capital One
+- 📍 **Location:** McLean, VA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [AI Tech Strategy and Operations Manager, Unified Tech S&O, Google Cloud](https://www.indeed.com/viewjob?jk=d486d673c4ca4db9) — Google
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $234k–$325k/yr
+### [Business Intelligence Analyst](https://www.indeed.com/viewjob?jk=a06c971dab8f54af) — BOAB Ventures
+- 📍 **Location:** McLean, VA, USA
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior Cybersecurity Program Manager](https://www.indeed.com/viewjob?jk=335f1d18f49e6b66) — NuByt
-- 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $80–$85/hr
+### [Senior Program Analyst](https://www.indeed.com/viewjob?jk=d5721cba4a06acd5) — Tetra Tech
+- 📍 **Location:** Washington, DC, USA
+- 💰 **Salary:** $110k–$130k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Business Analyst](https://www.indeed.com/viewjob?jk=060f8a0d5118fe49) — AssetWorks
+- 📍 **Location:** Washington, DC, USA
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Business Analyst – CMDB Authoritative Sources](https://www.indeed.com/viewjob?jk=35409345dcdff91b) — CACI International
+- 📍 **Location:** Chantilly, VA, USA
+- 💰 **Salary:** $104k–$218k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager](https://uk.indeed.com/viewjob?jk=01d158f342fa3bbb) — BGBx
+- 📍 **Location:** London, ENG, UK
+- 💰 **Salary:** $45k–$55k/yr
+- **Work mode:** Remote in-state eligible
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Manager – Commercial Transformation](https://uk.indeed.com/viewjob?jk=39268e535a67f814) — AVEVA
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Sales Operations Analyst](https://uk.indeed.com/viewjob?jk=b741eb533c0edb03) — Just Eat Takeaway.com
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Sales Operations Analyst](https://uk.indeed.com/viewjob?jk=a6ecad57cbc6a6a1) — Just Eat
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Business Analyst](https://uk.indeed.com/viewjob?jk=850303a6b6709fb2) — Invesco
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Cyber Threat Intelligence Analyst](https://uk.indeed.com/viewjob?jk=930df173ac215ced) — CoreWeave Europe
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Geopolitical Threat Intelligence Analyst](https://uk.indeed.com/viewjob?jk=c8180d2fe40dd6aa) — CoreWeave Europe
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager- Financial Crime Remediation](https://uk.indeed.com/viewjob?jk=e69eb1aded15755e) — AMS
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Investigations Manager](https://uk.indeed.com/viewjob?jk=f45b077cef4edd33) — Haleon
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Project Manager](https://uk.indeed.com/viewjob?jk=36e4b5373c60d845) — LondonEnergy
+- 📍 **Location:** London, ENG, UK
+- 💰 **Salary:** $73k–$80k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Project Manager](https://uk.indeed.com/viewjob?jk=8d704f6f27b6b530) — Public Sector Resourcing
+- 📍 **Location:** Croydon, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Project Manager, Legal Operations](https://uk.indeed.com/viewjob?jk=20033517f5343c69) — CHANEL
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Security Project Manager - Coworking, M&A, MAC, Reno](https://uk.indeed.com/viewjob?jk=0ce4c3d9cf571067) — Milestone Technologies
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Business Analyst](https://uk.indeed.com/viewjob?jk=5ab53cc0e14cb958) — Czarnikow Group
+- 📍 **Location:** London, ENG, UK
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Finance Data Analyst](https://uk.indeed.com/viewjob?jk=a7e90f4c9f2d4ad7) — Wates
+- 📍 **Location:** Finsbury Park, ENG, UK
 - **Work mode:** On-site
 - **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Intelligence Analyst – Active Clearance Required](https://www.indeed.com/viewjob?jk=1256173c0dbb436f) — Lawrence Livermore National Laboratory
-- 📍 **Location:** Livermore, CA, USA
-- 💰 **Salary:** $122k–$186k/yr
+### [Project Manager - Government & Digital Transformation](https://ae.indeed.com/viewjob?jk=1a3ad0d9343f9662) — BlackStone eIT
+- 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-16
 
-### [Senior IT Business Analyst (1053) - Department of Technology](https://www.indeed.com/viewjob?jk=253a0f46b8a9b276) — City and County of San Francisco
+### [Senior Business Operations Manager I](https://www.indeed.com/viewjob?jk=c4ae2823cc4b2515) — Rocket Lab USA
+- 📍 **Location:** Pasadena, CA, USA
+- 💰 **Salary:** $95k–$119k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-17
+
+### [Associate Project Manager](https://www.indeed.com/viewjob?jk=371ebd7e182687b8) — ABM Industries Inc.
+- 📍 **Location:** Los Angeles, CA, USA
+- 💰 **Salary:** $65k–$120k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [International Operations Analyst](https://www.indeed.com/viewjob?jk=bed0536d91cef593) — Skechers
+- 📍 **Location:** Manhattan Beach, CA, USA
+- 💰 **Salary:** $72k–$75k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-17
+
+### [Corporate Cybersecurity Analyst – Millennium Space Systems](https://www.indeed.com/viewjob?jk=abc3e3ad0ee8d106) — Boeing
+- 📍 **Location:** El Segundo, CA, USA
+- 💰 **Salary:** $100k–$182k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Program Operations Manager](https://www.indeed.com/viewjob?jk=79685e511f0bf41f) — FACES SF - Family And Child Empowerment Services
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $134k–$169k/yr
+- 💰 **Salary:** $85k–$100k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [Program Manager](https://www.indeed.com/viewjob?jk=2f5001b0db0bc651) — Unlimited Technology, Inc.
+### [Sr. Design Program Manager, DxD Design Operations](https://www.indeed.com/viewjob?jk=ee619136c31ed339) — Amazon.com
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $142k–$193k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Technical Program Manager, Business Operations Lead, Cloud Capacity Planning](https://www.indeed.com/viewjob?jk=1070ba386a18d60e) — Google
 - 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $140k–$165k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [IT Security Project Manager](https://www.indeed.com/viewjob?jk=66ba381ad380cb76) — Autodesk
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $141k–$175k/yr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [AI Deployment Strategist, Physics, Palo Alto](https://www.indeed.com/viewjob?jk=f9199c489216d270) — Mistral AI
-- 📍 **Location:** Palo Alto, CA, USA
+- 💰 **Salary:** $240k–$333k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Outreach Program Manager](https://www.indeed.com/viewjob?jk=0593d0f45f3f87d1) — HomeFirst
+### [Sr Hardware Engineering Program Manager](https://www.indeed.com/viewjob?jk=a6b56458206e370e) — Cisco
 - 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $107k/yr
+- 💰 **Salary:** $136k–$259k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [Fund Administration, Operations Analyst](https://www.indeed.com/viewjob?jk=a7fb571b2d2e984d) — Charles Schwab
+### [Program Manager, Principal](https://www.indeed.com/viewjob?jk=f3d77cc490d45365) — Pacific Gas and Electric
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $159k–$271k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Technical Program Manager](https://www.indeed.com/viewjob?jk=4ceaa933db042ec8) — Decagon
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $31.25–$36.06/hr
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Trade Operations Analyst](https://www.indeed.com/viewjob?jk=25fef333b32f41c6) — KLA
-- 📍 **Location:** Milpitas, CA, USA
-- 💰 **Salary:** $90k–$154k/yr
+- 💰 **Salary:** $140k–$180k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Governance & Asset Operations Analyst](https://www.indeed.com/viewjob?jk=afc822b28516c4cc) — Astreya Partners
+### [Associate Project Manager](https://www.indeed.com/viewjob?jk=2292f81534ea1b40) — ABM Industries Inc.
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $65k–$120k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Fleet Operations Data Analyst](https://www.indeed.com/viewjob?jk=f72bd7ac7784967f) — ALTEN
+- 📍 **Location:** Foster City, CA, USA
+- 💰 **Salary:** $100k–$120k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Business Analyst](https://www.indeed.com/viewjob?jk=c1c9d706c38b4c92) — Pacific Gas and Electric
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $129k–$207k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Customer Support Strategy & Operations Analyst](https://www.indeed.com/viewjob?jk=e97f669766ee5a0b) — Okta
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $118k–$163k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Associate, Operations Analyst](https://www.indeed.com/viewjob?jk=6beb2ac4152eaf81) — FISICA
+- 📍 **Location:** San Leandro, CA, USA
+- 💰 **Salary:** $74k–$136k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Business Analyst II, SPS FP&A Vendor Management](https://www.indeed.com/viewjob?jk=7a4ef886f1f2332b) — Amazon.com
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $82k–$143k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Sales Operations Analyst](https://www.indeed.com/viewjob?jk=c1d57c8c2ec4758f) — Procept BioRobotics
 - 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $81k–$110k/yr
+- 💰 **Salary:** $121k–$142k/yr
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [NPN Program Operations Analyst](https://www.indeed.com/viewjob?jk=d92c6a1a33415cc4) — NVIDIA
+### [Senior Insurance Business Analyst](https://www.indeed.com/viewjob?jk=52073c3cc80d22b4) — AAA Mountain West Group
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $132k–$166k/yr
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Sr SAP Business Analyst, Supply Chain Master Data Management](https://www.indeed.com/viewjob?jk=cb08eb002d12bbf8) — Everpure
 - 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $112k–$254k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
 
-### [Project Operations Analyst](https://www.indeed.com/viewjob?jk=c612863a2e04a77b) — Stratus Team LLC
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $85k–$125k/yr
+### [Staff Program Analyst, Custom Silicon (CSG)](https://www.indeed.com/viewjob?jk=7fed076a8ab79461) — Qualcomm
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $122k–$182k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Sr. Business Analyst- Contact Center Operations](https://www.indeed.com/viewjob?jk=70d2c102630373f2) — CareMore Health Management Services, LLC
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $85k–$161k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-16
