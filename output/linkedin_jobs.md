@@ -1,404 +1,462 @@
 # 🔥 LinkedIn — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-18 09:57 UTC*
+*Last updated: 2026-12-18 22:21 UTC*
 
-**92 new role(s)** since last run · 97 total in last 1h
+**103 new role(s)** since last run · 103 total in last 1h
 
-### [Workday Project Manager](https://www.linkedin.com/jobs/view/4502056947/) — Strada
-- 📍 **Location:** Australian Capital Territory, Australia
+### [Senior Project Manager - Healthcare](https://www.linkedin.com/jobs/view/4504153269/) — CVS Health
+- 📍 **Location:** Annapolis, MD
+- 💰 **Salary:** $66,330.00 - $145,860.00
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager ERP/IFS](https://www.linkedin.com/jobs/view/4502070341/) — CGI
-- 📍 **Location:** Warsaw, Mazowieckie, Poland
+### [Sr. Project Manager - Aviation Construction - Houston, TX (Remote)](https://www.linkedin.com/jobs/view/4502979628/) — Henderson Scott US
+- 📍 **Location:** Houston, TX
+- 💰 **Salary:** $140,000.00/yr - $165,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager Distribution Solutions](https://www.linkedin.com/jobs/view/4444988728/) — ABB
-- 📍 **Location:** Bucharest, Bucharest, Romania
+### [Project Manager (Marketing)](https://www.linkedin.com/jobs/view/4504150714/) — Big Sea
+- 📍 **Location:** Washington, DC
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager/Senior Project Manager, Impact Assessment/Biodiversity/Ecology](https://www.linkedin.com/jobs/view/4502789097/) — Ramboll
-- 📍 **Location:** Los Angeles, CA
+### [Project Manager](https://www.linkedin.com/jobs/view/4504155542/) — SiiRA
+- 📍 **Location:** South Africa
 - 🕒 **Posted:** 2026-12-18
 
-### [Senior Project Manager - Onshore Wind & Solar PV](https://www.linkedin.com/jobs/view/4502246770/) — Ramboll
-- 📍 **Location:** Princeton, NJ
-- 💰 **Salary:** $160,000 to $190,000
+### [Project Manager](https://www.linkedin.com/jobs/view/4488069781/) — Verra Mobility
+- 📍 **Location:** Texas, United States
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager - CIG](https://www.linkedin.com/jobs/view/4503911635/) — Core & Main
-- 📍 **Location:** North Carolina, United States
+### [Project Manager - Primarily Remote ($65,000-$75,000)](https://www.linkedin.com/jobs/view/4504156412/) — 2TON
+- 📍 **Location:** Delray Beach, FL
+- 💰 **Salary:** $65,000-$75,000
 - 🕒 **Posted:** 2026-12-18
 
-### [Sr. Project Manager](https://www.linkedin.com/jobs/view/4497239098/) — Privia Health
+### [Construction & Capital Project Manager](https://www.linkedin.com/jobs/view/4502556675/) — Globe 24-7
+- 📍 **Location:** Denver, CO
+- 💰 **Salary:** $180,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Sr. Project Manager- Power & Energy](https://www.linkedin.com/jobs/view/4470241234/) — WSP in the U.S.
+- 📍 **Location:** Denver, CO
+- 💰 **Salary:** $145,400 - $259,100
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager - Remote](https://www.linkedin.com/jobs/view/4504159305/) — Largeton Group
+- 📍 **Location:** Virginia, United States
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager, Settlements](https://www.linkedin.com/jobs/view/4502982625/) — Clean Power Alliance
 - 📍 **Location:** United States
-- 💰 **Salary:** $85,000 to $105,000
+- 💰 **Salary:** $106,094.00/yr - $164,445.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [SAP Technical Project Manager-8+ years](https://www.linkedin.com/jobs/view/4502074222/) — MindBrain
-- 📍 **Location:** India
+### [Project Manager/Project Engineer](https://www.linkedin.com/jobs/view/4495054417/) — WSP in Canada
+- 📍 **Location:** Vaughan, Ontario, Canada
+- 💰 **Salary:** $104,100 – $138,000
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4503433188/) — Team Housing Solutions, Inc.
-- 📍 **Location:** New Braunfels, TX
+### [Project Manager](https://www.linkedin.com/jobs/view/4504143933/) — Franca® Agency
+- 📍 **Location:** Mexico City, Mexico
 - 🕒 **Posted:** 2026-12-18
 
-### [Provider Program Manager-Value Based Care](https://www.linkedin.com/jobs/view/4488101945/) — TriWest Healthcare Alliance
-- 📍 **Location:** Phoenix, AZ
-- 💰 **Salary:** $115,000 - $135,000 per year
+### [Sr Project Manager](https://www.linkedin.com/jobs/view/4504150563/) — HOK
+- 📍 **Location:** St Louis, MO
 - 🕒 **Posted:** 2026-12-18
 
-### [AI Technical Program Manager – Remote](https://www.linkedin.com/jobs/view/4503940109/) — Cognizant
-- 📍 **Location:** Dallas, TX
-- 💰 **Salary:** $140,000 - $155,000
+### [Technical Program Manager](https://www.linkedin.com/jobs/view/4502997002/) — EXL
+- 📍 **Location:** British Columbia, Canada
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4503943114/) — Iron Mountain
-- 📍 **Location:** Jackson, MS
-- 💰 **Salary:** $89,200.00 - $118,900.00
+### [Senior IT Integration Program Manager (M&A) - Remote Work](https://www.linkedin.com/jobs/view/4502978711/) — BairesDev
+- 📍 **Location:** Santo Domingo, Distrito Nacional, Dominican Republic
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Manager, Dangerous Goods](https://www.linkedin.com/jobs/view/4502072346/) — Jobgether
+### [Program Manager](https://www.linkedin.com/jobs/view/4502994093/) — Haystack
 - 📍 **Location:** United States
-- 💰 **Salary:** $104,000–$130,000,
+- 💰 **Salary:** $112,800 – $162,150
 - 🕒 **Posted:** 2026-12-18
 
-### [Sr Program Manager](https://www.linkedin.com/jobs/view/4503926927/) — Behavioral Health Network, Inc (BHN)
-- 📍 **Location:** Westfield, MA
-- 💰 **Salary:** $104,355 - $138,270.38
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Events Program Manager](https://www.linkedin.com/jobs/view/4502063771/) — Arctic Wolf
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Engineering Program Manager](https://www.linkedin.com/jobs/view/4503946214/) — Veeco
-- 📍 **Location:** Somerset, NJ
-- 💰 **Salary:** $107,000—$156,000,
-- 🕒 **Posted:** 2026-12-18
-
-### [Lead Program Manager](https://www.linkedin.com/jobs/view/4503927575/) — Coherent Corp.
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4502061710/) — SAIC
-- 📍 **Location:** Tampa, FL
-- 💰 **Salary:** $80,001 - $120,000
-- 🕒 **Posted:** 2026-12-18
-
-### [Product Line Program Manager](https://www.linkedin.com/jobs/view/4503942177/) — Collins Aerospace
-- 📍 **Location:** Winston-Salem, NC
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager – Operations](https://www.linkedin.com/jobs/view/4503920886/) — Wabtec Corporation
-- 📍 **Location:** Greater Kolkata Area
-- 🕒 **Posted:** 2026-12-18
-
-### [Information System Security Manager (ISSM)](https://www.linkedin.com/jobs/view/4503943051/) — Collins Aerospace
-- 📍 **Location:** Fulton, MD
-- 🕒 **Posted:** 2026-12-18
-
-### [IT Project Manager (PLCYPLN)](https://www.linkedin.com/jobs/view/4502057847/) — Air Force Civilian Service
-- 📍 **Location:** Fairfax, VA
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager, Security GRC](https://www.linkedin.com/jobs/view/4503916964/) — Anthropic
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $255,000—$270,000 USD
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager, Security GRC](https://www.linkedin.com/jobs/view/4503915975/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $255,000—$270,000 USD
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager (Cybersecurity and ZTNA)](https://www.linkedin.com/jobs/view/4503931636/) — Info Origin Inc.
-- 📍 **Location:** Delhi, India
-- 🕒 **Posted:** 2026-12-18
-
-### [IS Project Manager](https://www.linkedin.com/jobs/view/4502074065/) — ABB
-- 📍 **Location:** Cracow, Małopolskie, Poland
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Operations Manager](https://www.linkedin.com/jobs/view/4503752672/) — Digital G-FORCE
-- 📍 **Location:** Hyderabad, Telangana, India
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Operations Manager (Payments) | Brainer](https://www.linkedin.com/jobs/view/4502077244/) — Jobgether
-- 📍 **Location:** Switzerland
-- 🕒 **Posted:** 2026-12-18
-
-### [【Program Manager】外資系BPOサービス会社│～1800万円](https://www.linkedin.com/jobs/view/4498408833/) — en world Japan K.K.
-- 📍 **Location:** Tokyo, Japan
-- 🕒 **Posted:** 2026-12-18
-
-### [Time & Scheduling Project Manager - ANZ](https://www.linkedin.com/jobs/view/4502063942/) — Kraft Heinz
-- 📍 **Location:** Southbank, Victoria, Australia
-- 🕒 **Posted:** 2026-12-18
-
-### [APAC Commercial Operations Analyst](https://www.linkedin.com/jobs/view/4503934349/) — Dexcom Philippines
-- 📍 **Location:** Taguig, National Capital Region, Philippines
-- 🕒 **Posted:** 2026-12-18
-
-### [Security Analyst](https://www.linkedin.com/jobs/view/4503906315/) — Thales
-- 📍 **Location:** Singapore, Singapore
-- 🕒 **Posted:** 2026-12-18
-
-### [Research Security Analyst, Office of Research Security (Hybrid/Galveston)](https://www.linkedin.com/jobs/view/4503779692/) — The University of Texas Medical Branch
-- 📍 **Location:** Galveston, TX
-- 🕒 **Posted:** 2026-12-18
-
-### [Cybersecurity Analyst](https://www.linkedin.com/jobs/view/4502034814/) — Hirely
-- 📍 **Location:** India
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst CTB](https://www.linkedin.com/jobs/view/4503928905/) — University of California, San Francisco
-- 📍 **Location:** California, United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Loss Prevention Program Manager](https://www.linkedin.com/jobs/view/4503945283/) — Officeworks
-- 📍 **Location:** Chadstone, Victoria, Australia
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Analyst](https://www.linkedin.com/jobs/view/4503928656/) — Amentum
-- 📍 **Location:** San Clemente, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Junior Operations Analyst](https://www.linkedin.com/jobs/view/4502070414/) — Namaa Partners
-- 📍 **Location:** Riyadh, Riyadh, Saudi Arabia
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Data Analyst](https://www.linkedin.com/jobs/view/4503932829/) — Hexcel Corporation
-- 📍 **Location:** Amesbury, MA
-- 💰 **Salary:** $86,000 to $110,000
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4503936527/) — Weyerhaeuser
-- 📍 **Location:** Seattle, WA
-- 💰 **Salary:** $69,396- $104,095
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4503929786/) — Weyerhaeuser
-- 📍 **Location:** Hot Springs, AR
-- 💰 **Salary:** $69,396- $104,095
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Data Analyst](https://www.linkedin.com/jobs/view/4502077334/) — Abbott
-- 📍 **Location:** Irving, TX
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Analyst](https://www.linkedin.com/jobs/view/4502071626/) — Barclays
-- 📍 **Location:** Istanbul, Istanbul, Türkiye
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Analyst](https://www.linkedin.com/jobs/view/4502062746/) — Tap Growth ai
-- 📍 **Location:** Singapore, Singapore
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Business Analyst - Professional Billing](https://www.linkedin.com/jobs/view/4503789932/) — Boston Medical Center (BMC)
-- 📍 **Location:** United States
-- 💰 **Salary:** $78,000.00- $113,000.00
-- 🕒 **Posted:** 2026-12-18
-
-### [VIE - CMMS Data Analyst](https://www.linkedin.com/jobs/view/4503930631/) — Air Liquide
-- 📍 **Location:** Petaling Jaya, Selangor, Malaysia
-- 🕒 **Posted:** 2026-12-18
-
-### [Sr. Medicare Program Analyst](https://www.linkedin.com/jobs/view/4485642072/) — Privia Health
-- 📍 **Location:** United States
-- 💰 **Salary:** $85,000 to $100,000
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst - Remote](https://www.linkedin.com/jobs/view/4503931882/) — Torentify
-- 📍 **Location:** United States
-- 💰 **Salary:** $82,100 – $117,200
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai](https://www.linkedin.com/jobs/view/4503945182/) — Husky Technologies
-- 📍 **Location:** Chennai, Tamil Nadu, India
-- 🕒 **Posted:** 2026-12-18
-
-### [Associate Program Manager – Supply Chain Cost & PnL](https://www.linkedin.com/jobs/view/4502077186/) — Purplle.com
-- 📍 **Location:** Mumbai Metropolitan Region
-- 🕒 **Posted:** 2026-12-18
-
-### [Revenue Operations Analyst](https://www.linkedin.com/jobs/view/4502085102/) — Jobgether
-- 📍 **Location:** Spain
-- 🕒 **Posted:** 2026-12-18
-
-### [Competitive Intelligence Analyst](https://www.linkedin.com/jobs/view/4503946295/) — Teradata
-- 📍 **Location:** Hyderabad, Telangana, India
-- 🕒 **Posted:** 2026-12-18
-
-### [AI Project Manager](https://www.linkedin.com/jobs/view/4503937408/) — Cognizant
-- 📍 **Location:** Polanco, Mexico City, Mexico
-- 🕒 **Posted:** 2026-12-18
-
-### [Lead Principal Technical Program Manager - Nashville](https://www.linkedin.com/jobs/view/4502076546/) — Oracle
-- 📍 **Location:** Nashville, TN
-- 💰 **Salary:** $116,600 - $264,100 per year
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager Process Improvement & System Implementation](https://www.linkedin.com/jobs/view/4502904547/) — Wageningen University & Research
-- 📍 **Location:** Wageningen, Gelderland, Netherlands
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Technical Project Manager – Databricks Client Projects (m/f/d)](https://www.linkedin.com/jobs/view/4502028588/) — Ultra Tendency
-- 📍 **Location:** Lisbon, Lisbon, Portugal
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Technical Project Manager – Databricks Client Projects (m/f/d)](https://www.linkedin.com/jobs/view/4502022882/) — Ultra Tendency
-- 📍 **Location:** Madrid, Community of Madrid, Spain
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager – Finance Systems & RPA](https://www.linkedin.com/jobs/view/4502054850/) — Libran IT
-- 📍 **Location:** Canberra, Australian Capital Territory, Australia
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4502084000/) — Betsi Cadwaladr University Health Board
-- 📍 **Location:** Wrexham, Wales, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [A08 PROJECT MANAGER](https://www.linkedin.com/jobs/view/4503951019/) — Robert Walters
-- 📍 **Location:** Brisbane, Queensland, Australia
-- 💰 **Salary:** $102.29/hr - A$108.09/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4503944246/) — Apex Systems
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4503945116/) — Gana-A'Yoo, Limited
-- 📍 **Location:** Edison, NJ
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Analyst / Project Manager contractor](https://www.linkedin.com/jobs/view/4501493884/) — Randstad Digital Americas
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager 3](https://www.linkedin.com/jobs/view/4502069880/) — Oracle
-- 📍 **Location:** United States
-- 💰 **Salary:** $70,500 - $166,100 per year
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Analyst - Remote](https://www.linkedin.com/jobs/view/4503944300/) — Torentify
+### [Senior Program Manager](https://www.linkedin.com/jobs/view/4502987424/) — Infinite Computer Solutions
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Manager 5](https://www.linkedin.com/jobs/view/4502075671/) — Oracle
-- 📍 **Location:** United States
-- 💰 **Salary:** $114,600 - $234,600 per year
-- 🕒 **Posted:** 2026-12-18
-
-### [Technical Program Manager, Software](https://www.linkedin.com/jobs/view/4503952160/) — Swarm Aero
+### [Program Manager, NGDCA Program Office](https://www.linkedin.com/jobs/view/4504154595/) — IREN
 - 📍 **Location:** United States
 - 🕒 **Posted:** 2026-12-18
 
-### [USG Program Manager](https://www.linkedin.com/jobs/view/4503940535/) — Planet
-- 📍 **Location:** Arlington, VA
-- 💰 **Salary:** $118,170—$147,690 USD
+### [Senior Technical Infrastructure Program Manager, Data Center Launch](https://www.linkedin.com/jobs/view/4504146420/) — Amazon Web Services (AWS)
+- 📍 **Location:** Dublin, County Dublin, Ireland
 - 🕒 **Posted:** 2026-12-18
 
-### [PROJECT MANAGER IV - OPS](https://www.linkedin.com/jobs/view/4502088224/) — Johns Hopkins Medicine
-- 📍 **Location:** Washington DC-Baltimore Area
+### [Senior Software Technical Program Manager](https://www.linkedin.com/jobs/view/4486966198/) — NVIDIA
+- 📍 **Location:** Yokneam Ilit, North District, Israel
 - 🕒 **Posted:** 2026-12-18
 
-### [Open Source Intelligence Analyst](https://www.linkedin.com/jobs/view/4502093161/) — Archer
-- 📍 **Location:** Sterling, VA
+### [Principal Technical Program Manager, IoT](https://www.linkedin.com/jobs/view/4488997344/) — CMT.AI
+- 📍 **Location:** Massachusetts, United States
+- 💰 **Salary:** $144,600 to $180,700
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Analyst](https://www.linkedin.com/jobs/view/4478189961/) — Air Force Civilian Service
-- 📍 **Location:** Fort Meade, MD
-- 💰 **Salary:** $76,463.00/yr - $118,204.00/yr
+### [Senior Staff Technical Program Manager](https://www.linkedin.com/jobs/view/4504157445/) — Compass
+- 📍 **Location:** Boston, NY
+- 💰 **Salary:** $243,300-$270,000
 - 🕒 **Posted:** 2026-12-18
 
-### [Technical Program Manager [AQ-31472]](https://www.linkedin.com/jobs/view/4502019554/) — Aquent
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Lead Technical Program Manager - GT COO Strategic Program Execution](https://www.linkedin.com/jobs/view/4502082468/) — Archer
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Investment Product Strategist - BNY Investments](https://www.linkedin.com/jobs/view/4502093164/) — Archer
-- 📍 **Location:** London, England, United Kingdom
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4502092295/) — Element 8
-- 📍 **Location:** Dubai, United Arab Emirates
-- 🕒 **Posted:** 2026-12-18
-
-### [Marketing Project Manager](https://www.linkedin.com/jobs/view/4503948508/) — Latinum HR Solutions
-- 📍 **Location:** Dubai, United Arab Emirates
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4502094536/) — Gateworth Group
-- 📍 **Location:** Dubai, United Arab Emirates
-- 🕒 **Posted:** 2026-12-18
-
-### [Healthcare EDI Business Analyst](https://www.linkedin.com/jobs/view/4499498075/) — Silicontek Inc
+### [Senior Program Manager (Systems/Platform)](https://www.linkedin.com/jobs/view/4502543887/) — Woodward, Inc.
 - 📍 **Location:** Irvine, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager – Clearing Operations](https://www.linkedin.com/jobs/view/4416660259/) — Euronext
-- 📍 **Location:** Paris, Île-de-France, France
+### [Senior Technical Program Manager](https://www.linkedin.com/jobs/view/4504150610/) — MBC Game Studio
+- 📍 **Location:** Canada
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager - Indirect Distribution F/M/X](https://www.linkedin.com/jobs/view/4502503232/) — Accor
+### [SAP Program Manager- Senior  Manager](https://www.linkedin.com/jobs/view/4462493872/) — PwC
+- 📍 **Location:** Birmingham, AL
+- 💰 **Salary:** $124,000 - $280,000
+- 🕒 **Posted:** 2026-12-18
+
+### [IT Project/Program Manager](https://www.linkedin.com/jobs/view/4504156436/) — Stefanini Group
+- 📍 **Location:** Dearborn, MI
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Program Manager](https://www.linkedin.com/jobs/view/4504161216/) — Prescient Edge
+- 📍 **Location:** Fort George G. Meade, MD
+- 💰 **Salary:** $110,000 - $150,000
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Program Manager](https://www.linkedin.com/jobs/view/4504152636/) — Prescient Edge
+- 📍 **Location:** Norfolk, VA
+- 💰 **Salary:** $100,000 - $135,000
+- 🕒 **Posted:** 2026-12-18
+
+### [Engineering Program Manager - CIP Management](https://www.linkedin.com/jobs/view/4504158331/) — City of Charlotte
+- 📍 **Location:** Charlotte, NC
+- 💰 **Salary:** $111,072 – $123,413
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4502994150/) — Haystack
+- 📍 **Location:** Greater Seattle Area
+- 💰 **Salary:** $120,900 to $217,650
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Engineering Project Manager](https://www.linkedin.com/jobs/view/4470969027/) — Amentum
+- 📍 **Location:** Vandenberg Village, CA
+- 💰 **Salary:** $130,000 - $145,000 annually
+- 🕒 **Posted:** 2026-12-18
+
+### [HBITS-08-15176-Project Manager-Expert](https://www.linkedin.com/jobs/view/4504165035/) — Knowledge Builders Inc
+- 📍 **Location:** Albany, NY
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4502994166/) — Maitsys
+- 📍 **Location:** Wilson, NC
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager - Project Engineering site Olen](https://www.linkedin.com/jobs/view/4459967856/) — Umicore
+- 📍 **Location:** Olen, Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-18
+
+### [Expert Program Manager - AI & Data Portfolio](https://www.linkedin.com/jobs/view/4502974920/) — Finezi Inc.
+- 📍 **Location:** Oakland, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager Skill Level 2](https://www.linkedin.com/jobs/view/4504146751/) — Avid Technology Professionals
+- 📍 **Location:** Annapolis Junction, MD
+- 🕒 **Posted:** 2026-12-18
+
+### [SAP Program Manager- Senior  Manager](https://www.linkedin.com/jobs/view/4462700738/) — PwC
+- 📍 **Location:** Charlotte, NC
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4504159252/) — Chickasaw Nation Industries, Inc.
+- 📍 **Location:** Huntsville, AL
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Technical Project Manager – Agentic AI](https://www.linkedin.com/jobs/view/4502552706/) — Trinus Corporation
+- 📍 **Location:** Newport Beach, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager I – PMO](https://www.linkedin.com/jobs/view/4502569165/) — Quadrant Technologies
+- 📍 **Location:** Mexico
+- 🕒 **Posted:** 2026-12-18
+
+### [Nuclear Safety Project Manager](https://www.linkedin.com/jobs/view/4454080636/) — Kinectrics
+- 📍 **Location:** Toronto, Ontario, Canada
+- 💰 **Salary:** $120,000 - $145,000
+- 🕒 **Posted:** 2026-12-18
+
+### [EHS Project Manager (w/m/d)](https://www.linkedin.com/jobs/view/4493854277/) — Momentive
+- 📍 **Location:** Leverkusen, North Rhine-Westphalia, Germany
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4504145804/) — Leo Tech, LLC
+- 📍 **Location:** Fort Knox, KY
+- 💰 **Salary:** $103,000-$125,000
+- 🕒 **Posted:** 2026-12-18
+
+### [Implementation Manager](https://www.linkedin.com/jobs/view/4502977737/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $90,000 - $150,000
+- 🕒 **Posted:** 2026-12-18
+
+### [DATA ANALYST II | CRM & GROWTH](https://www.linkedin.com/jobs/view/4504153495/) — Inter
+- 📍 **Location:** Belo Horizonte, Minas Gerais, Brazil
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Analyst - AI Operations & Business Development](https://www.linkedin.com/jobs/view/4502562285/) — Datatation
+- 📍 **Location:** Florida, United States
+- 💰 **Salary:** $35,000-$48,000 USD
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Business Intelligence Analyst - Customs and Border Protection](https://www.linkedin.com/jobs/view/4504146832/) — The Rehancement Group, Inc.
+- 📍 **Location:** Washington, DC
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Cyber Security Analyst - Microsoft Sentinel & Defender XDR (w/m/d)](https://www.linkedin.com/jobs/view/4504126558/) — BDO Germany
+- 📍 **Location:** Munich, Bavaria, Germany
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Analyst: Strategy & M&A](https://www.linkedin.com/jobs/view/4504145935/) — ChurchDesk
+- 📍 **Location:** Berlin, Berlin, Germany
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Analyst: Strategy & M&A](https://www.linkedin.com/jobs/view/4504151806/) — ChurchDesk
+- 📍 **Location:** Copenhagen, Capital Region of Denmark, Denmark
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Security Analyst - Security Operations](https://www.linkedin.com/jobs/view/4502570183/) — Mortenson
+- 📍 **Location:** Minneapolis, MN
+- 💰 **Salary:** $119,800 - $179,800
+- 🕒 **Posted:** 2026-12-18
+
+### [Sr Security Analyst - Integration (Hopkins, MN - Hybrid)](https://www.linkedin.com/jobs/view/4493913028/) — Digi International
+- 📍 **Location:** Hopkins, MN
+- 💰 **Salary:** $95,000 - $149,000
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Cyber Security Analyst - Microsoft Sentinel & Defender XDR (w/m/d)](https://www.linkedin.com/jobs/view/4504122652/) — BDO Germany
+- 📍 **Location:** Frankfurt am Main, Hesse, Germany
+- 🕒 **Posted:** 2026-12-18
+
+### [Emergency Services Project Manager](https://www.linkedin.com/jobs/view/4504153573/) — Carolina Restoration Services
+- 📍 **Location:** Morrisville, NC
+- 🕒 **Posted:** 2026-12-18
+
+### [Cybersecurity Analyst](https://www.linkedin.com/jobs/view/4504155384/) — Bertram Capital
+- 📍 **Location:** Broomfield, CO
+- 🕒 **Posted:** 2026-12-18
+
+### [Healthcare Provider Strategy Analyst](https://www.linkedin.com/jobs/view/4504159236/) — IDR, Inc.
+- 📍 **Location:** Franklin, TN
+- 🕒 **Posted:** 2026-12-18
+
+### [Compliance & Security Manager*in (m/w/d) in Voll- oder Teilzeit](https://www.linkedin.com/jobs/view/4502980676/) — NAKO Gesundheitsstudie
+- 📍 **Location:** Heidelberg, Gauteng, South Africa
+- 🕒 **Posted:** 2026-12-18
+
+### [Quality, Risk & Security Manager](https://www.linkedin.com/jobs/view/4504159219/) — RH Marine Netherlands B.V.
+- 📍 **Location:** Schiedam, South Holland, Netherlands
+- 🕒 **Posted:** 2026-12-18
+
+### [Information Security Manager](https://www.linkedin.com/jobs/view/4502553721/) — Cable Bahamas Ltd.
+- 📍 **Location:** Nassau, New Providence, The Bahamas
+- 🕒 **Posted:** 2026-12-18
+
+### [Compliance Program Manager - Analyst](https://www.linkedin.com/jobs/view/4504149894/) — ReFocus Eye Health
+- 📍 **Location:** Westwood, NJ
+- 🕒 **Posted:** 2026-12-18
+
+### [Compliance Program Manager - Analyst](https://www.linkedin.com/jobs/view/4504153713/) — ReFocus Eye Health
+- 📍 **Location:** Reston, VA
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4504162175/) — TekWissen India
+- 📍 **Location:** Indiana, United States
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager](https://www.linkedin.com/jobs/view/4502974995/) — Swim Recruiting
+- 📍 **Location:** West Vancouver, British Columbia, Canada
+- 💰 **Salary:** $120,000.00/yr - CA$125,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4502980647/) — Spait Infotech
+- 📍 **Location:** Canada
+- 🕒 **Posted:** 2026-12-18
+
+### [Securitized Credit Junior Data Analyst](https://www.linkedin.com/jobs/view/4502989340/) — ArrowMark Partners
+- 📍 **Location:** Denver, CO
+- 💰 **Salary:** $70,000 – $105,000 USD
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4504154508/) — Strive Health Services LLC
+- 📍 **Location:** Denver, CO
+- 💰 **Salary:** $70,000 - $83,000
+- 🕒 **Posted:** 2026-12-18
+
+### [INTERDISCIPLINARY OPERATIONS RESEARCH ANALYST/DATA SCIENTIST](https://www.linkedin.com/jobs/view/4504156544/) — Naval Air Warfare Center Training Systems Division (NAWCTSD)
+- 📍 **Location:** Patuxent River, MD
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4504142897/) — TalentConnect
+- 📍 **Location:** India
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4502560535/) — Resource Logistics Inc.
+- 📍 **Location:** Vienna, VA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Program Analyst](https://www.linkedin.com/jobs/view/4504148718/) — Prescient Edge
+- 📍 **Location:** Bethesda, MD
+- 💰 **Salary:** $100,000 - $120,000
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4504163068/) — TalentConnect
+- 📍 **Location:** India
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4502962340/) — Self-employed
+- 📍 **Location:** Mathura, Uttar Pradesh, India
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager, Global Logistics](https://www.linkedin.com/jobs/view/4504145430/) — Amazon
+- 📍 **Location:** Shanghai, Shanghai, China
+- 🕒 **Posted:** 2026-12-18
+
+### [Implementation Project Manager](https://www.linkedin.com/jobs/view/4502994238/) — Entrata
+- 📍 **Location:** United States
+- 💰 **Salary:** $62,300.00/yr - $99,400.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4504158465/) — Cherokee Federal
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager: office space buildout](https://www.linkedin.com/jobs/view/4500332211/) — Soar Staffing, LLC
+- 📍 **Location:** Manhattan, NY
+- 💰 **Salary:** $125,000.00/yr - $140,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager, Commercialization](https://www.linkedin.com/jobs/view/4502554740/) — Sol de Janeiro
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $100,000 USD - $115,000 USD
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4502559512/) — Atlas Search
+- 📍 **Location:** West Caldwell, NJ
+- 💰 **Salary:** $125,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager (JFK)](https://www.linkedin.com/jobs/view/4504163232/) — IDR, Inc.
+- 📍 **Location:** Queens, NY
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Data Analyst](https://www.linkedin.com/jobs/view/4502997126/) — NLB Services
+- 📍 **Location:** Newark, NJ
+- 💰 **Salary:** $110.00/yr - $125.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Sales Operations Analyst](https://www.linkedin.com/jobs/view/4504147903/) — Appian
+- 📍 **Location:** Newark, NJ
+- 💰 **Salary:** $100,000 USD - $135,000 USD
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager with Medicare Claims Data Experience](https://www.linkedin.com/jobs/view/4504155666/) — iAdeptive Technologies
+- 📍 **Location:** Columbia, MD
+- 🕒 **Posted:** 2026-12-18
+
+### [Technical Program Manager III, Data Center Design, Cloud Networking](https://www.linkedin.com/jobs/view/4502983673/) — Google
+- 📍 **Location:** Reston, VA
+- 💰 **Salary:** $163000 - $236000
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Analyst - Agile Transformation (Extensive US Travel Required)](https://www.linkedin.com/jobs/view/4504162367/) — CompassX Group
+- 📍 **Location:** United States
+- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Business Analyst](https://www.linkedin.com/jobs/view/4504159364/) — PETADATA
+- 📍 **Location:** Herndon, VA
+- 🕒 **Posted:** 2026-12-18
+
+### [Scientific Program Manager](https://www.linkedin.com/jobs/view/4502999005/) — Axle
+- 📍 **Location:** Bethesda, MD
+- 💰 **Salary:** $154,000 USD - $158,000 USD
+- 🕒 **Posted:** 2026-12-18
+
+### [Security Analyst with One Trust & Mimecast experience](https://www.linkedin.com/jobs/view/4503300067/) — I Link Communications Inc
+- 📍 **Location:** Washington, DC
+- 🕒 **Posted:** 2026-12-18
+
+### [Intelligence Analyst](https://www.linkedin.com/jobs/view/4504160429/) — Control Risks
+- 📍 **Location:** Washington, DC
+- 💰 **Salary:** $70,000.00/yr - $85,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Event Security Analyst](https://www.linkedin.com/jobs/view/4504155638/) — Control Risks
+- 📍 **Location:** Washington, DC
+- 💰 **Salary:** $80,000.00/yr - $90,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Strategic Project Manager](https://www.linkedin.com/jobs/view/4504146988/) — Swooped
+- 📍 **Location:** United States
+- 💰 **Salary:** $150,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Strategic Program Manager, GTM Growth](https://www.linkedin.com/jobs/view/4504149932/) — Swooped
+- 📍 **Location:** United States
+- 💰 **Salary:** $144,000.00/yr - $219,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4504163296/) — SPECTRAFORCE
+- 📍 **Location:** United States
+- 🕒 **Posted:** 2026-12-18
+
+### [Technical Program Manager](https://www.linkedin.com/jobs/view/4502990431/) — Harvey Nash
+- 📍 **Location:** United States
+- 💰 **Salary:** $80.00/hr - $95.00/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager, Customer Success](https://www.linkedin.com/jobs/view/4504143688/) — Swooped
+- 📍 **Location:** United States
+- 💰 **Salary:** $120,000.00/yr - $140,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Onboarding Program Manager](https://www.linkedin.com/jobs/view/4504162567/) — Swooped
+- 📍 **Location:** United States
+- 💰 **Salary:** $125,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Information Technology Project Manager](https://www.linkedin.com/jobs/view/4502985736/) — iSpace, Inc.
+- 📍 **Location:** Los Angeles, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst - Customer Data Modeling (Contract)](https://www.linkedin.com/jobs/view/4504174002/) — CompassX Group
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $110,000.00/yr - $145,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Data Analyst - Customer Data Modeling (Contract)](https://www.linkedin.com/jobs/view/4504164368/) — CompassX Group
+- 📍 **Location:** Los Angeles, CA
+- 💰 **Salary:** $110,000.00/yr - $145,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [IRIS2 Cybersecurity Manager](https://www.linkedin.com/jobs/view/4502557738/) — Eutelsat
 - 📍 **Location:** Issy-les-Moulineaux, Île-de-France, France
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager (Remote)](https://www.linkedin.com/jobs/view/4503951639/) — Remote Hunter
+### [Senior Program Manager, Strategic Operations](https://www.linkedin.com/jobs/view/4504167279/) — Swooped
 - 📍 **Location:** United States
-- 💰 **Salary:** $85,000 - $105,000 annually
+- 💰 **Salary:** $145,000.00/yr - $170,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Senior Creative Digital Project Manager](https://www.linkedin.com/jobs/view/4503966066/) — Remote Hunter
-- 📍 **Location:** United States
-- 💰 **Salary:** $105,000 to $120,000,
+### [Manufacturing Program Manager](https://www.linkedin.com/jobs/view/4502987627/) — Chasepro
+- 📍 **Location:** Santa Rosa, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Associate Technology Project Manager](https://www.linkedin.com/jobs/view/4502502198/) — TalentHop
-- 📍 **Location:** United States
-- 💰 **Salary:** $105,000.00/yr - $130,000.00/yr
+### [Senior Program Manager with extensive Oracle and Salesforce Experience](https://www.linkedin.com/jobs/view/4499371497/) — Jade Global
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-18
 
-### [AEC Healthcare Project Manager](https://www.linkedin.com/jobs/view/4430712112/) — Bodwé Professional Services Group
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Analyst / Project Manager - WFH](https://www.linkedin.com/jobs/view/4503947792/) — Torentify
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Customer Program Manager](https://www.linkedin.com/jobs/view/4502502124/) — TalentHop
-- 📍 **Location:** United States
-- 💰 **Salary:** $127,772.00/yr - $199,928.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior IT Program Manager](https://www.linkedin.com/jobs/view/4502080957/) — TalentHop
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-18
-
-### [Staff IT Program Manager](https://www.linkedin.com/jobs/view/4503946464/) — ŌURA
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $179,000-$210,000
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager III, Environmental Health and Safety, Technical Infrastructure](https://www.linkedin.com/jobs/view/4502098422/) — Google
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $159000 - $230000
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager III, Enterprise Infrastructure Delivery, AI and Infrastructure](https://www.linkedin.com/jobs/view/4502092544/) — Google
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $159000 - $230000
-- 🕒 **Posted:** 2026-12-18
-
-### [Technical Program Manager II, Core Tech Google Finance](https://www.linkedin.com/jobs/view/4502092549/) — Google
+### [Product Security Manager - Software Assurance](https://www.linkedin.com/jobs/view/4504168242/) — TikTok USDS Joint Venture
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $138000 - $197000
-- 🕒 **Posted:** 2026-12-18
-
-### [Learning & Development (L&D) Project Manager](https://www.linkedin.com/jobs/view/4487713480/) — LTA Research
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $55 - $70
+- 💰 **Salary:** $254400 - $480000 annually
 - 🕒 **Posted:** 2026-12-18
