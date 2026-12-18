@@ -4465,3 +4465,4 @@
 {"job_count": 116, "run_attempt": "1", "run_id": "50141866839", "timestamp": "2026-12-17T22:54:44Z", "workflow": "linkedin"}
 {"job_count": 20, "run_attempt": "1", "run_id": "50154524172", "timestamp": "2026-12-17T22:55:22Z", "workflow": "hiringcafe"}
 {"job_count": 122, "run_attempt": "1", "run_id": "50185109101", "timestamp": "2026-12-18T02:45:18Z", "workflow": "linkedin"}
+{"job_count": 4, "run_attempt": "1", "run_id": "50196896501", "timestamp": "2026-12-18T02:46:35Z", "workflow": "google_jobs"}
