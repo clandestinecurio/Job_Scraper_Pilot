@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-23 03:24 UTC*
+*Last updated: 2026-12-23 10:48 UTC*
 
 **0 new role(s)** since last run · 4 total in last 24h
 
