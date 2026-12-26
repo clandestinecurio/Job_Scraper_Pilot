@@ -1,166 +1,142 @@
 # 🔥 LinkedIn — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-26 02:22 UTC*
+*Last updated: 2026-12-26 08:36 UTC*
 
-**38 new role(s)** since last run · 38 total in last 1h
+**32 new role(s)** since last run · 32 total in last 1h
 
-### [IT Project Manager](https://www.linkedin.com/jobs/view/4505263606/) — Talemexa
-- 📍 **Location:** United Kingdom
+### [Project Manager, High Voltage](https://www.linkedin.com/jobs/view/4504288560/) — DEPCOM Power, Inc
+- 📍 **Location:** Scottsdale, AZ
+- 💰 **Salary:** $150k - $190k per year
 - 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4505275147/) — Talemexa
+### [Technical Project Manager](https://www.linkedin.com/jobs/view/4505291065/) — Talemexa
+- 📍 **Location:** Germany
+- 🕒 **Posted:** 2026-12-26
+
+### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4504299150/) — DEPCOM Power, Inc
+- 📍 **Location:** Scottsdale, AZ
+- 💰 **Salary:** $100k - $145k per year
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager - Care Coordination](https://www.linkedin.com/jobs/view/4506600102/) — MyDigitalWork
 - 📍 **Location:** United States
+- 💰 **Salary:** $160K–$210K/yr
 - 🕒 **Posted:** 2026-12-26
 
-### [Business Operations Manager](https://www.linkedin.com/jobs/view/4505267607/) — Haystack
+### [Business Analyst](https://www.linkedin.com/jobs/view/4505270758/) — Talemexa
+- 📍 **Location:** Germany
+- 🕒 **Posted:** 2026-12-26
+
+### [Engineering Program Manager](https://www.linkedin.com/jobs/view/4475132673/) — Broadcom
+- 📍 **Location:** Duluth, GA
+- 🕒 **Posted:** 2026-12-26
+
+### [Project Manager III](https://www.linkedin.com/jobs/view/4504285675/) — GAMA-1 Technologies
+- 📍 **Location:** Greenbelt, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [Technical Program Manager, GenAI Serving Efficiency, DeepMind](https://www.linkedin.com/jobs/view/4505267958/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Technical Program Manager, Frontier AI, DeepMind](https://www.linkedin.com/jobs/view/4505274666/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager - Cost Excellence](https://www.linkedin.com/jobs/view/4505267947/) — Voltas Limited - A TATA Enterprise
+- 📍 **Location:** Mumbai Metropolitan Region
+- 🕒 **Posted:** 2026-12-26
+
+### [Surface Ship Maintenance Project Manager](https://www.linkedin.com/jobs/view/4506396301/) — Serco
+- 📍 **Location:** Everett, WA
+- 🕒 **Posted:** 2026-12-26
+
+### [Lead Technical Program Manager (Electronic Trading Services)](https://www.linkedin.com/jobs/view/4505282334/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4504291464/) — Exo
+- 📍 **Location:** Westerville, OH
+- 🕒 **Posted:** 2026-12-26
+
+### [Project Manager III](https://www.linkedin.com/jobs/view/4504286622/) — GAMA-1 Technologies
+- 📍 **Location:** Greenbelt, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [Lead Technical Program Manager - Risk Technology (Program Governance and Management)](https://www.linkedin.com/jobs/view/4505275676/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Market Risk Technology - Data Technical Program Manager](https://www.linkedin.com/jobs/view/4505273686/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Principal Program Manager](https://www.linkedin.com/jobs/view/4505291097/) — Archer
+- 📍 **Location:** Nashville, TN
+- 💰 **Salary:** $90,100.00/yr - $209,500.00/yr
+- 🕒 **Posted:** 2026-12-26
+
+### [Technical Project Manager III](https://www.linkedin.com/jobs/view/4505270783/) — Archer
+- 📍 **Location:** Jersey City, NJ
+- 💰 **Salary:** $114,000.00/yr - $155,000.00/yr
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior Program Manager (Atlassian Jira, Escalation Process)](https://www.linkedin.com/jobs/view/4505290070/) — Archer
+- 📍 **Location:** Seattle, WA
+- 💰 **Salary:** $83,000.00/yr - $166,100.00/yr
+- 🕒 **Posted:** 2026-12-26
+
+### [Lead Technical Program Manager (Commercial & Investment Bank)](https://www.linkedin.com/jobs/view/4505284301/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Lead Technical Program Manager - Athena (Commercial & Investment Bank)](https://www.linkedin.com/jobs/view/4505287129/) — Archer
+- 📍 **Location:** London, England, United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [CES Lead Technical Program Manager (Consumer & Community Banking - Core Engineering Solutions)](https://www.linkedin.com/jobs/view/4505279515/) — Archer
+- 📍 **Location:** Plano, TX
+- 💰 **Salary:** $140,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-26
+
+### [Threat Analyst (IT Security)](https://www.linkedin.com/jobs/view/4502764153/) — ArrowCore Group
 - 📍 **Location:** United States
-- 💰 **Salary:** $127,800 to $194,600 USD
+- 💰 **Salary:** $180,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-26
 
-### [PCCE/UCCE AI Project Manager](https://www.linkedin.com/jobs/view/4504916054/) — InfiCare Staffing
-- 📍 **Location:** Pittsburgh, PA
+### [Senior Data Analyst](https://www.linkedin.com/jobs/view/4504279889/) — THK Solutions (Pvt) Limited
+- 📍 **Location:** Abu Dhabi Emirate, United Arab Emirates
 - 🕒 **Posted:** 2026-12-26
 
-### [Project Manager, Flagship Keynote Event - Logitech G (Contract)](https://www.linkedin.com/jobs/view/4504919734/) — Logitech
-- 📍 **Location:** Las Vegas, NV
+### [Data Analyst - Rock Island, IL](https://www.linkedin.com/jobs/view/4506384579/) — Serco
+- 📍 **Location:** Davenport, IA
 - 🕒 **Posted:** 2026-12-26
 
-### [Program Manager II, DEX, Amazon-Now](https://www.linkedin.com/jobs/view/4506383026/) — Amazon
-- 📍 **Location:** Riyadh, Riyadh, Saudi Arabia
-- 🕒 **Posted:** 2026-12-26
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4505273250/) — Hader Solutions
-- 📍 **Location:** Tucson, AZ
-- 🕒 **Posted:** 2026-12-26
-
-### [Program Manager, Intermediate IT & ATS](https://www.linkedin.com/jobs/view/4506337336/) — Connected Logistics
-- 📍 **Location:** Alexandria, VA
-- 💰 **Salary:** $140,000.00- 150,000.00
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Program Manager, IT & ATS](https://www.linkedin.com/jobs/view/4506331715/) — Connected Logistics
-- 📍 **Location:** Alexandria, VA
-- 💰 **Salary:** $155,000.00- 165,000.00
-- 🕒 **Posted:** 2026-12-26
-
-### [9451 | IT Project Manager (m/w/x)](https://www.linkedin.com/jobs/view/4506376569/) — iPAXX Nord GmbH
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-26
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4505281077/) — Strive Solutions
-- 📍 **Location:** Gloucester, MA
-- 🕒 **Posted:** 2026-12-26
-
-### [PROGRAM MANAGER L1](https://www.linkedin.com/jobs/view/4506367753/) — Wipro
+### [Senior Data Analyst](https://www.linkedin.com/jobs/view/4506399132/) — FedEx
 - 📍 **Location:** Gurugram, Haryana, India
 - 🕒 **Posted:** 2026-12-26
 
-### [Technical Program Manager](https://www.linkedin.com/jobs/view/4505270384/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $205,000 to $250,000
+### [Investment Strategy Analyst, Specialist](https://www.linkedin.com/jobs/view/4505276578/) — Archer
+- 📍 **Location:** Charlotte, NC
 - 🕒 **Posted:** 2026-12-26
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4504266926/) — Crystal Mountain Resort
-- 📍 **Location:** Enumclaw, WA
-- 💰 **Salary:** $44.50 - $50.00/hour
+### [Principal Program Manager – Repair Services Operations](https://www.linkedin.com/jobs/view/4505283287/) — Archer
+- 📍 **Location:** Houston, TX
 - 🕒 **Posted:** 2026-12-26
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4505270321/) — Hader Solutions
-- 📍 **Location:** Waco, TX
+### [Senior HR Data Analyst - Workforce Planning (Workforce Analysis)](https://www.linkedin.com/jobs/view/4505291103/) — Archer
+- 📍 **Location:** Nashville, TN
+- 💰 **Salary:** $81,800.00/yr - $166,100.00/yr
 - 🕒 **Posted:** 2026-12-26
 
-### [Aviation Site Activation Project Manager](https://www.linkedin.com/jobs/view/4505267546/) — Wynen's
-- 📍 **Location:** Richmond, VA
+### [Investment Strategy Analyst](https://www.linkedin.com/jobs/view/4505274660/) — Archer
+- 📍 **Location:** Charlotte, NC
 - 🕒 **Posted:** 2026-12-26
 
-### [Engineering Program Manager](https://www.linkedin.com/jobs/view/4505272276/) — Boulder Connect
-- 📍 **Location:** Baltimore, MD
+### [Technical Program Manager, Gemma, DeepMind](https://www.linkedin.com/jobs/view/4505280508/) — Archer
+- 📍 **Location:** London, England, United Kingdom
 - 🕒 **Posted:** 2026-12-26
 
-### [Manufacturing Program Manager](https://www.linkedin.com/jobs/view/4505266638/) — Boulder Connect
-- 📍 **Location:** Huntsville, AL
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Technical Program Manager](https://www.linkedin.com/jobs/view/4505273289/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $148,835 to $175,100
-- 🕒 **Posted:** 2026-12-26
-
-### [IT Project Manager](https://www.linkedin.com/jobs/view/4505273207/) — Talemexa
-- 📍 **Location:** Germany
-- 🕒 **Posted:** 2026-12-26
-
-### [Technical Business Analyst – Wealth Management & Local Equities Trading](https://www.linkedin.com/jobs/view/4506383118/) — Dicetek LLC
-- 📍 **Location:** Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates
-- 🕒 **Posted:** 2026-12-26
-
-### [Cybersecurity Manager](https://www.linkedin.com/jobs/view/4505271330/) — Hader Solutions
-- 📍 **Location:** Beavercreek, OH
-- 🕒 **Posted:** 2026-12-26
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4505276165/) — Boulder Connect
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [Software Project Manager](https://www.linkedin.com/jobs/view/4505263661/) — Boulder Connect
-- 📍 **Location:** Grand Rapids, MI
-- 🕒 **Posted:** 2026-12-26
-
-### [IT Project Manager](https://www.linkedin.com/jobs/view/4505271351/) — Hader Solutions
-- 📍 **Location:** Green Bay, WI
-- 🕒 **Posted:** 2026-12-26
-
-### [Business Analyst](https://www.linkedin.com/jobs/view/4505277236/) — EY
-- 📍 **Location:** Bengaluru, Karnataka, India
-- 🕒 **Posted:** 2026-12-26
-
-### [Aerospace Engineering Project Manager](https://www.linkedin.com/jobs/view/4505265627/) — Boulder Connect
-- 📍 **Location:** Wichita, KS
-- 🕒 **Posted:** 2026-12-26
-
-### [Quality Program Manager](https://www.linkedin.com/jobs/view/4505259848/) — Boulder Connect
-- 📍 **Location:** Huntsville, AL
-- 🕒 **Posted:** 2026-12-26
-
-### [Airspace Operations Research Analyst](https://www.linkedin.com/jobs/view/4505274209/) — Boulder Connect
-- 📍 **Location:** Des Moines, WA
-- 🕒 **Posted:** 2026-12-26
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4505271257/) — unem
-- 📍 **Location:** Sydney, New South Wales, Australia
-- 🕒 **Posted:** 2026-12-26
-
-### [Cyber Security Analyst](https://www.linkedin.com/jobs/view/4505260736/) — Workafy
-- 📍 **Location:** India
-- 🕒 **Posted:** 2026-12-26
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4505280129/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $155,000 to $236,000
-- 🕒 **Posted:** 2026-12-26
-
-### [Compliance Program Manager](https://www.linkedin.com/jobs/view/4505279069/) — Strive Solutions
-- 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-26
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4505278021/) — Talemexa
-- 📍 **Location:** Germany
-- 🕒 **Posted:** 2026-12-26
-
-### [Equity Research Analyst](https://www.linkedin.com/jobs/view/4282288519/) — Fidelity Canada
-- 📍 **Location:** Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-12-26
-
-### [Senior Technical Program Manager](https://www.linkedin.com/jobs/view/4505275256/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $212,330 to $249,800
-- 🕒 **Posted:** 2026-12-26
-
-### [Recruiting Operations Program Manager](https://www.linkedin.com/jobs/view/4505270385/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $160,000 to $275,000
-- 🕒 **Posted:** 2026-12-26
-
-### [Implementation Manager](https://www.linkedin.com/jobs/view/4505262716/) — Haystack
-- 📍 **Location:** United States
-- 💰 **Salary:** $90,000 - $125,000
+### [Assistant Project Manager - Multifamily Construction](https://www.linkedin.com/jobs/view/4506385581/) — Michael Page
+- 📍 **Location:** Los Angeles County, CA
+- 💰 **Salary:** $130,000.00/yr - $150,000.00/yr
 - 🕒 **Posted:** 2026-12-26
