@@ -1,149 +1,166 @@
 # 🔥 LinkedIn — Megan's Strategy, Security & Operations Roles
-*Last updated: 2026-12-25 21:54 UTC*
+*Last updated: 2026-12-26 02:22 UTC*
 
-**31 new role(s)** since last run · 31 total in last 1h
+**38 new role(s)** since last run · 38 total in last 1h
 
-### [Senior Architectural Project Manager - Remote - Innovative Tech!](https://www.linkedin.com/jobs/view/4504277221/) — CyberCoders
+### [IT Project Manager](https://www.linkedin.com/jobs/view/4505263606/) — Talemexa
+- 📍 **Location:** United Kingdom
+- 🕒 **Posted:** 2026-12-26
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4505275147/) — Talemexa
 - 📍 **Location:** United States
-- 💰 **Salary:** $130,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-25
+- 🕒 **Posted:** 2026-12-26
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4504264883/) — New Roots Institute
+### [Business Operations Manager](https://www.linkedin.com/jobs/view/4505267607/) — Haystack
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-25
+- 💰 **Salary:** $127,800 to $194,600 USD
+- 🕒 **Posted:** 2026-12-26
 
-### [Assistant Project Manager, Construction (Full-Time)](https://www.linkedin.com/jobs/view/4506363221/) — Mate&Work
-- 📍 **Location:** Argentina
-- 💰 **Salary:** USD $810 - $1,150/month
-- 🕒 **Posted:** 2026-12-25
+### [PCCE/UCCE AI Project Manager](https://www.linkedin.com/jobs/view/4504916054/) — InfiCare Staffing
+- 📍 **Location:** Pittsburgh, PA
+- 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4506379085/) — AIA Minnesota
-- 📍 **Location:** Minneapolis, MN
-- 💰 **Salary:** $90,000 to $125,000
-- 🕒 **Posted:** 2026-12-25
+### [Project Manager, Flagship Keynote Event - Logitech G (Contract)](https://www.linkedin.com/jobs/view/4504919734/) — Logitech
+- 📍 **Location:** Las Vegas, NV
+- 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4504279204/) — CyberCoders
-- 📍 **Location:** Richmond, VA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior MEP Project Manager](https://www.linkedin.com/jobs/view/4506359830/) — Smart Directions Company
+### [Program Manager II, DEX, Amazon-Now](https://www.linkedin.com/jobs/view/4506383026/) — Amazon
 - 📍 **Location:** Riyadh, Riyadh, Saudi Arabia
-- 🕒 **Posted:** 2026-12-25
+- 🕒 **Posted:** 2026-12-26
 
-### [Supervising Project Manager](https://www.linkedin.com/jobs/view/4505273085/) — KGDR Consultants Inc.
-- 📍 **Location:** Tabuk, Saudi Arabia
-- 🕒 **Posted:** 2026-12-25
+### [Program Manager](https://www.linkedin.com/jobs/view/4505273250/) — Hader Solutions
+- 📍 **Location:** Tucson, AZ
+- 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4504262924/) — CyberCoders
-- 📍 **Location:** Atlanta, GA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-25
+### [Program Manager, Intermediate IT & ATS](https://www.linkedin.com/jobs/view/4506337336/) — Connected Logistics
+- 📍 **Location:** Alexandria, VA
+- 💰 **Salary:** $140,000.00- 150,000.00
+- 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4504266807/) — CyberCoders
-- 📍 **Location:** Apex, NC
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-25
+### [Senior Program Manager, IT & ATS](https://www.linkedin.com/jobs/view/4506331715/) — Connected Logistics
+- 📍 **Location:** Alexandria, VA
+- 💰 **Salary:** $155,000.00- 165,000.00
+- 🕒 **Posted:** 2026-12-26
 
-### [Traveling Federal Project Manager salary up to $200k](https://www.linkedin.com/jobs/view/4504262932/) — CyberCoders
-- 📍 **Location:** Norfolk, VA
-- 💰 **Salary:** $150,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4504281071/) — CyberCoders
-- 📍 **Location:** Long Beach, CA
-- 💰 **Salary:** $130,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior Program Manager](https://www.linkedin.com/jobs/view/4504284027/) — CyberCoders
-- 📍 **Location:** Newport Beach, CA
-- 💰 **Salary:** $150,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior Program Manager](https://www.linkedin.com/jobs/view/4504263888/) — CyberCoders
-- 📍 **Location:** Santa Ana, CA
-- 💰 **Salary:** $150,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4504262925/) — Creative Circle
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $160.00/hr
-- 🕒 **Posted:** 2026-12-25
-
-### [Traveling Senior Project Manager](https://www.linkedin.com/jobs/view/4504281067/) — CyberCoders
-- 📍 **Location:** New Lebanon, IN
-- 💰 **Salary:** $140,000.00/yr - $210,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Project Manager - G/U - Commercial Construction](https://www.linkedin.com/jobs/view/4504271634/) — CyberCoders
-- 📍 **Location:** Fairfax, VA
-- 💰 **Salary:** $110,000.00/yr - $140,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4504279202/) — CyberCoders
-- 📍 **Location:** Pittsburgh, PA
-- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Assistant Project Manager - Groundup Commercial Construction](https://www.linkedin.com/jobs/view/4504275480/) — CyberCoders
-- 📍 **Location:** Phoenix, AZ
-- 🕒 **Posted:** 2026-12-25
-
-### [Project Manager - Data Centers](https://www.linkedin.com/jobs/view/4504280178/) — CyberCoders
-- 📍 **Location:** Fairfax, VA
-- 💰 **Salary:** $140,000.00/yr - $190,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Traveling Senior Project Manager](https://www.linkedin.com/jobs/view/4504269616/) — CyberCoders
-- 📍 **Location:** Okmulgee, OK
-- 💰 **Salary:** $140,000.00/yr - $210,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4504284024/) — CyberCoders
-- 📍 **Location:** Salem, VA
-- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4504267786/) — CyberCoders
-- 📍 **Location:** Pittsburgh, PA
-- 💰 **Salary:** $100,000.00/yr - $130,000.00/yr
-- 🕒 **Posted:** 2026-12-25
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4504264818/) — Bluestone Recruitment
-- 📍 **Location:** Melbourne, Victoria, Australia
-- 💰 **Salary:** $140k-$180k
-- 🕒 **Posted:** 2026-12-25
-
-### [Sr Business Analyst](https://www.linkedin.com/jobs/view/4504262884/) — Netrolynx AI
+### [9451 | IT Project Manager (m/w/x)](https://www.linkedin.com/jobs/view/4506376569/) — iPAXX Nord GmbH
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-25
+- 🕒 **Posted:** 2026-12-26
 
-### [Data Analyst Junior : Power BI et IA](https://www.linkedin.com/jobs/view/4504272548/) — Expleo Group
-- 📍 **Location:** Tangier, Tanger-Tetouan-Al Hoceima, Morocco
-- 🕒 **Posted:** 2026-12-25
+### [Project Manager](https://www.linkedin.com/jobs/view/4505281077/) — Strive Solutions
+- 📍 **Location:** Gloucester, MA
+- 🕒 **Posted:** 2026-12-26
 
-### [Finance Control Business Analyst](https://www.linkedin.com/jobs/view/4504272524/) — Moxell
+### [PROGRAM MANAGER L1](https://www.linkedin.com/jobs/view/4506367753/) — Wipro
+- 📍 **Location:** Gurugram, Haryana, India
+- 🕒 **Posted:** 2026-12-26
+
+### [Technical Program Manager](https://www.linkedin.com/jobs/view/4505270384/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $205,000 to $250,000
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4504266926/) — Crystal Mountain Resort
+- 📍 **Location:** Enumclaw, WA
+- 💰 **Salary:** $44.50 - $50.00/hour
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4505270321/) — Hader Solutions
+- 📍 **Location:** Waco, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Aviation Site Activation Project Manager](https://www.linkedin.com/jobs/view/4505267546/) — Wynen's
+- 📍 **Location:** Richmond, VA
+- 🕒 **Posted:** 2026-12-26
+
+### [Engineering Program Manager](https://www.linkedin.com/jobs/view/4505272276/) — Boulder Connect
+- 📍 **Location:** Baltimore, MD
+- 🕒 **Posted:** 2026-12-26
+
+### [Manufacturing Program Manager](https://www.linkedin.com/jobs/view/4505266638/) — Boulder Connect
+- 📍 **Location:** Huntsville, AL
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior Technical Program Manager](https://www.linkedin.com/jobs/view/4505273289/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $148,835 to $175,100
+- 🕒 **Posted:** 2026-12-26
+
+### [IT Project Manager](https://www.linkedin.com/jobs/view/4505273207/) — Talemexa
+- 📍 **Location:** Germany
+- 🕒 **Posted:** 2026-12-26
+
+### [Technical Business Analyst – Wealth Management & Local Equities Trading](https://www.linkedin.com/jobs/view/4506383118/) — Dicetek LLC
+- 📍 **Location:** Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates
+- 🕒 **Posted:** 2026-12-26
+
+### [Cybersecurity Manager](https://www.linkedin.com/jobs/view/4505271330/) — Hader Solutions
+- 📍 **Location:** Beavercreek, OH
+- 🕒 **Posted:** 2026-12-26
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4505276165/) — Boulder Connect
 - 📍 **Location:** Dallas, TX
-- 🕒 **Posted:** 2026-12-25
+- 🕒 **Posted:** 2026-12-26
 
-### [Operations Analyst - Entry to Mid Level](https://www.linkedin.com/jobs/view/4504271660/) — GEOFIELDS (T) LIMITED
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-25
+### [Software Project Manager](https://www.linkedin.com/jobs/view/4505263661/) — Boulder Connect
+- 📍 **Location:** Grand Rapids, MI
+- 🕒 **Posted:** 2026-12-26
 
-### [Data Analyst](https://www.linkedin.com/jobs/view/4504262886/) — Netrolynx AI
-- 📍 **Location:** United States
-- 💰 **Salary:** $108,500 to $155,000
-- 🕒 **Posted:** 2026-12-25
+### [IT Project Manager](https://www.linkedin.com/jobs/view/4505271351/) — Hader Solutions
+- 📍 **Location:** Green Bay, WI
+- 🕒 **Posted:** 2026-12-26
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4505239675/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-25
+### [Business Analyst](https://www.linkedin.com/jobs/view/4505277236/) — EY
+- 📍 **Location:** Bengaluru, Karnataka, India
+- 🕒 **Posted:** 2026-12-26
 
-### [Business Analyst I](https://www.linkedin.com/jobs/view/4505234873/) — Superworq
-- 📍 **Location:** United States
-- 💰 **Salary:** $47,000 to $70,000 per year
-- 🕒 **Posted:** 2026-12-25
+### [Aerospace Engineering Project Manager](https://www.linkedin.com/jobs/view/4505265627/) — Boulder Connect
+- 📍 **Location:** Wichita, KS
+- 🕒 **Posted:** 2026-12-26
 
-### [Business Analyst II](https://www.linkedin.com/jobs/view/4505248275/) — Superworq
+### [Quality Program Manager](https://www.linkedin.com/jobs/view/4505259848/) — Boulder Connect
+- 📍 **Location:** Huntsville, AL
+- 🕒 **Posted:** 2026-12-26
+
+### [Airspace Operations Research Analyst](https://www.linkedin.com/jobs/view/4505274209/) — Boulder Connect
+- 📍 **Location:** Des Moines, WA
+- 🕒 **Posted:** 2026-12-26
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4505271257/) — unem
+- 📍 **Location:** Sydney, New South Wales, Australia
+- 🕒 **Posted:** 2026-12-26
+
+### [Cyber Security Analyst](https://www.linkedin.com/jobs/view/4505260736/) — Workafy
+- 📍 **Location:** India
+- 🕒 **Posted:** 2026-12-26
+
+### [Program Manager](https://www.linkedin.com/jobs/view/4505280129/) — Haystack
 - 📍 **Location:** United States
-- 🕒 **Posted:** 2026-12-25
+- 💰 **Salary:** $155,000 to $236,000
+- 🕒 **Posted:** 2026-12-26
+
+### [Compliance Program Manager](https://www.linkedin.com/jobs/view/4505279069/) — Strive Solutions
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-26
+
+### [Data Analyst](https://www.linkedin.com/jobs/view/4505278021/) — Talemexa
+- 📍 **Location:** Germany
+- 🕒 **Posted:** 2026-12-26
+
+### [Equity Research Analyst](https://www.linkedin.com/jobs/view/4282288519/) — Fidelity Canada
+- 📍 **Location:** Toronto, Ontario, Canada
+- 🕒 **Posted:** 2026-12-26
+
+### [Senior Technical Program Manager](https://www.linkedin.com/jobs/view/4505275256/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $212,330 to $249,800
+- 🕒 **Posted:** 2026-12-26
+
+### [Recruiting Operations Program Manager](https://www.linkedin.com/jobs/view/4505270385/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $160,000 to $275,000
+- 🕒 **Posted:** 2026-12-26
+
+### [Implementation Manager](https://www.linkedin.com/jobs/view/4505262716/) — Haystack
+- 📍 **Location:** United States
+- 💰 **Salary:** $90,000 - $125,000
+- 🕒 **Posted:** 2026-12-26
