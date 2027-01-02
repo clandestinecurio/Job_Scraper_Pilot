@@ -1,91 +1,37 @@
 # 🔥 LinkedIn — Megan's Strategy, Security & Operations Roles
-*Last updated: 2027-01-02 00:58 UTC*
+*Last updated: 2027-01-02 06:01 UTC*
 
-**21 new role(s)** since last run · 21 total in last 1h
+**8 new role(s)** since last run · 8 total in last 1h
 
-### [Project Manager - Field Services - Power](https://www.linkedin.com/jobs/view/4506003881/) — Sunbelt Solomon
-- 📍 **Location:** Riverside, CA
+### [Traveling Senior Project Manager](https://www.linkedin.com/jobs/view/4506022139/) — CyberCoders
+- 📍 **Location:** New Lebanon, IN
 - 🕒 **Posted:** 2027-01-02
 
-### [Senior Consultant - Program Manager/Technical Project Manager](https://www.linkedin.com/jobs/view/4486322359/) — Slalom
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $125,000 to $153,000
+### [Engineering Program Manager (Semiconductor - $450-550k TC)](https://www.linkedin.com/jobs/view/4506012517/) — CyberCoders
+- 📍 **Location:** Colorado Springs, CO
 - 🕒 **Posted:** 2027-01-02
 
-### [Technical Program Manager](https://www.linkedin.com/jobs/view/4507117524/) — Bux
-- 📍 **Location:** San Mateo, CA
+### [IN Project Manager 矿山 北京/上海](https://www.linkedin.com/jobs/view/4506012605/) — Innomotics
+- 📍 **Location:** Shanghai, Shanghai, China
 - 🕒 **Posted:** 2027-01-02
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4507108915/) — Talemexa
-- 📍 **Location:** United States
+### [Project Manager (Energy)](https://www.linkedin.com/jobs/view/4506018336/) — 康士伯控制系统(上海)有限公司
+- 📍 **Location:** Shanghai, Shanghai, China
 - 🕒 **Posted:** 2027-01-02
 
-### [Business Intelligence Manager](https://www.linkedin.com/jobs/view/4507131180/) — Qcells North America
-- 📍 **Location:** San Francisco, CA
+### [Project Manager 光伏工程项目经理](https://www.linkedin.com/jobs/view/4506022203/) — 万浦投资(中国)有限公司
+- 📍 **Location:** Beijing, Beijing, China
 - 🕒 **Posted:** 2027-01-02
 
-### [Operations Analyst](https://www.linkedin.com/jobs/view/4507122350/) — Bux
-- 📍 **Location:** San Mateo, CA
+### [Engineering Program Manager (Semiconductor - $450-550k TC)](https://www.linkedin.com/jobs/view/4506010609/) — CyberCoders
+- 📍 **Location:** Duluth, GA
 - 🕒 **Posted:** 2027-01-02
 
-### [SAP Data Analyst](https://www.linkedin.com/jobs/view/4507126202/) — Bux
-- 📍 **Location:** Hayward, CA
+### [Lead Deployment Strategist, Future Platforms | Housing](https://www.linkedin.com/jobs/view/4507967132/) — EliseAI
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $190,000 - $250,000 USD/CAD
 - 🕒 **Posted:** 2027-01-02
 
-### [Sr. Program Manager, Enterprise Accounts](https://www.linkedin.com/jobs/view/4506588852/) — Gables Search Group
-- 📍 **Location:** New Orleans, LA
-- 🕒 **Posted:** 2027-01-01
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4507127024/) — C.C. Construction, Inc.
-- 📍 **Location:** Plymouth County, MA
-- 🕒 **Posted:** 2027-01-01
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4507948456/) — ROA Talent
-- 📍 **Location:** Capital Region of Denmark, Denmark
-- 🕒 **Posted:** 2027-01-01
-
-### [Cyber Security Manager - Country Road Group](https://www.linkedin.com/jobs/view/4498238629/) — Country Road Group
-- 📍 **Location:** Cremorne, Victoria, Australia
-- 🕒 **Posted:** 2027-01-01
-
-### [(Senior) Project Manager (m/w/d/x) People Strategy & Organization](https://www.linkedin.com/jobs/view/4507952137/) — Deutsche Telekom Services Europe SE
-- 📍 **Location:** Cologne Bonn Region
-- 🕒 **Posted:** 2027-01-01
-
-### [(Senior) Project Manager (m/f/d) Commercial Strategy](https://www.linkedin.com/jobs/view/4507935894/) — Deutsche Telekom Services Europe SE
-- 📍 **Location:** Cologne Bonn Region
-- 🕒 **Posted:** 2027-01-01
-
-### [Sr. Project Manager](https://www.linkedin.com/jobs/view/4497468623/) — Blue Origin
-- 📍 **Location:** Greater Seattle Area
-- 🕒 **Posted:** 2027-01-01
-
-### [U.S. Citizen with Secret clearance only - Power BI, Data Analyst, and Cost Modeling](https://www.linkedin.com/jobs/view/4507940705/) — Apex Consulting Solutions, LLC
-- 📍 **Location:** Washington, DC
-- 🕒 **Posted:** 2027-01-01
-
-### [Senior Business Intelligence Analyst - Consumer Loan Servicing](https://www.linkedin.com/jobs/view/4507513782/) — Citizens
-- 📍 **Location:** Johnston, RI
-- 💰 **Salary:** $93,000 - $135,000 per year
-- 🕒 **Posted:** 2027-01-01
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4507937851/) — TaskVerse
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2027-01-01
-
-### [Business Analyst, Sr.](https://www.linkedin.com/jobs/view/4506792670/) — Superworq
-- 📍 **Location:** United States
-- 🕒 **Posted:** 2027-01-01
-
-### [Data Analyst](https://www.linkedin.com/jobs/view/4507946572/) — Harnham
-- 📍 **Location:** London Area, United Kingdom
-- 🕒 **Posted:** 2027-01-01
-
-### [Senior Architectural Project Manager - Remote - Innovative Tech!](https://www.linkedin.com/jobs/view/4506019137/) — CyberCoders
-- 📍 **Location:** United States
-- 💰 **Salary:** $130,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2027-01-01
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4505799988/) — CyberCoders
-- 📍 **Location:** Long Beach, CA
-- 🕒 **Posted:** 2027-01-01
+### [Program Manager, Stanford Executive Program](https://www.linkedin.com/jobs/view/4504174472/) — Stanford University
+- 📍 **Location:** Stanford, CA
+- 🕒 **Posted:** 2027-01-02
